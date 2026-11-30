@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d0c">
+<title>Casa da Promessa | Estratégia Digital</title>
+<style>
+:root{
+  --bg:#080c0b;--panel:#101715;--panel2:#151e1a;--gold:#d8b878;--gold2:#f1d9a4;
+  --ivory:#f4f0e7;--muted:#a9b0a8;--line:rgba(216,184,120,.22);--green:#748c79;
+  --serif:Georgia,"Times New Roman",serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:var(--bg);color:var(--ivory);font-family:var(--sans);overflow:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.17;background-image:radial-gradient(rgba(241,217,164,.24) .6px,transparent .6px);background-size:5px 5px;mask-image:linear-gradient(120deg,#000,transparent 72%)}
+.deck{height:100dvh;width:100%;position:relative;isolation:isolate}
+.slide{position:absolute;inset:0;display:none;padding:clamp(28px,5.2vw,76px) clamp(24px,7vw,104px) 84px;overflow:auto;background:
+ radial-gradient(ellipse at 86% 15%,rgba(95,119,91,.17),transparent 34%),
+ linear-gradient(135deg,#080c0b 0%,#0b110f 55%,#0b100e 100%)}
+.slide.active{display:flex;flex-direction:column;animation:enter .55s cubic-bezier(.2,.75,.2,1) both}
+@keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.slide:after{content:"";position:absolute;inset:20px;border:1px solid rgba(216,184,120,.12);pointer-events:none}
+.kicker{display:flex;align-items:center;gap:13px;text-transform:uppercase;letter-spacing:.22em;color:var(--gold);font-size:10px;font-weight:700}
+.kicker:before{content:"";width:30px;height:1px;background:var(--gold)}
+h1,h2,h3,p{margin-top:0}
+h1,h2,.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.035em}
+h1{font-size:clamp(48px,7.6vw,104px);line-height:.98;max-width:900px;margin:28px 0 24px}
+h2{font-size:clamp(38px,5.1vw,66px);line-height:1.02;margin:18px 0 16px;max-width:1000px}
+h3{font-size:18px;font-weight:600;letter-spacing:-.02em;margin:0 0 10px}
+.lead{font-size:clamp(16px,1.7vw,21px);line-height:1.65;color:#c5c9c1;max-width:760px}
+.small{font-size:12px;line-height:1.6;color:var(--muted)}
+.gold{color:var(--gold2)}
+.rule{width:72px;height:1px;background:linear-gradient(90deg,var(--gold),transparent);margin:22px 0}
+.eyebrow{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.cover{justify-content:center}
+.cover .wordmark{display:flex;align-items:center;gap:13px;color:var(--gold2);letter-spacing:.19em;text-transform:uppercase;font-size:10px;font-weight:700}
+.seal{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:20px;color:var(--gold)}
+.cover h1{margin-top:48px}
+.cover h1 span{display:block;color:var(--gold2);font-style:italic}
+.cover .lead{max-width:650px}
+.cover-foot{display:flex;gap:34px;flex-wrap:wrap;margin-top:56px;padding-top:20px;border-top:1px solid var(--line);max-width:760px}
+.cover-foot div{min-width:180px}
+.cover-foot b{display:block;font-size:12px;font-weight:600;color:var(--ivory);margin-bottom:5px}
+.cover-foot small{font-size:10px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.ornament{position:absolute;right:9%;top:18%;width:min(34vw,430px);aspect-ratio:1;border:1px solid rgba(216,184,120,.27);border-radius:50%;opacity:.85}
+.ornament:before,.ornament:after{content:"";position:absolute;border:1px solid rgba(216,184,120,.2);border-radius:50%;inset:12%}
+.ornament:after{inset:25%;background:radial-gradient(circle,rgba(216,184,120,.13),transparent 65%)}
+.ornament .orbit{position:absolute;width:11px;height:11px;border-radius:50%;background:var(--gold2);box-shadow:0 0 25px rgba(216,184,120,.6);top:13%;left:68%}
+.ornament .orbit.two{top:75%;left:15%;width:7px;height:7px}
+.grid{display:grid;gap:14px}
+.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:linear-gradient(145deg,rgba(22,32,27,.88),rgba(13,20,17,.88));border:1px solid var(--line);padding:25px 24px;position:relative;min-height:190px}
+.card:before{content:"";position:absolute;top:0;left:24px;width:34px;height:1px;background:var(--gold)}
+.card .num{font-family:var(--serif);font-size:34px;color:var(--gold);margin-bottom:22px}
+.card p{font-size:13px;line-height:1.65;color:#b8c0b8;margin:0}
+.card .label{font-size:9px;letter-spacing:.18em;color:var(--gold);text-transform:uppercase;margin-bottom:9px}
+.split{display:grid;grid-template-columns:1fr .82fr;gap:5vw;align-items:center}
+.quote{font-family:var(--serif);font-size:clamp(26px,3.1vw,42px);line-height:1.2;color:var(--gold2);border-left:1px solid var(--gold);padding:6px 0 6px 26px}
+.list{list-style:none;padding:0;margin:22px 0 0}
+.list li{display:flex;gap:13px;padding:12px 0;border-bottom:1px solid rgba(216,184,120,.13);font-size:14px;color:#d4d7cf;line-height:1.45}
+.list li:before{content:"✦";color:var(--gold);font-size:11px;margin-top:2px}
+.pill{display:inline-flex;border:1px solid var(--line);padding:8px 12px;color:var(--gold2);font-size:10px;letter-spacing:.1em;text-transform:uppercase;margin:4px 5px 4px 0}
+.metric{border-top:1px solid var(--line);padding-top:18px}
+.metric strong{font-family:var(--serif);font-size:42px;font-weight:400;color:var(--gold2);display:block}
+.metric span{font-size:10px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.phase{border-top:1px solid var(--gold);padding-top:18px}
+.phase .when{color:var(--gold);font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.phase h3{font-family:var(--serif);font-size:27px;font-weight:400;margin:12px 0}
+.phase p{font-size:13px;line-height:1.65;color:#b8c0b8}
+.profile-mark{width:150px;height:150px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;position:relative;margin:0 auto}
+.profile-mark:before{content:"";position:absolute;inset:10px;border:1px solid rgba(216,184,120,.3);border-radius:50%}
+.profile-mark span{font-family:var(--serif);font-size:46px;color:var(--gold2)}
+.profile-layout{display:grid;grid-template-columns:.7fr 1.3fr;gap:6vw;align-items:center;margin-top:20px}
+.profile-caption{text-align:center;margin-top:18px;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}
+.link{color:var(--gold2);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:3px}
+.end{justify-content:center}
+.end h2{font-size:clamp(50px,7vw,90px);max-width:850px}
+.nav{position:fixed;z-index:10;left:0;right:0;bottom:0;height:62px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,4vw,56px);background:rgba(7,11,10,.88);backdrop-filter:blur(14px);border-top:1px solid rgba(216,184,120,.14)}
+.nav-brand{font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+.controls{display:flex;align-items:center;gap:12px}
+button{border:1px solid var(--line);background:transparent;color:var(--ivory);width:36px;height:34px;cursor:pointer;font-size:16px}
+button:hover{background:rgba(216,184,120,.13);border-color:var(--gold)}
+.counter{font-size:10px;color:var(--muted);min-width:48px;text-align:center;letter-spacing:.1em}
+.progress{position:fixed;z-index:11;bottom:61px;left:0;height:2px;background:var(--gold);width:0;transition:width .35s}
+.hint{position:fixed;right:clamp(18px,4vw,56px);top:22px;color:rgba(244,240,231,.4);font-size:9px;letter-spacing:.12em;text-transform:uppercase;z-index:5}
+@media(max-width:800px){
+ .slide{padding:44px 28px 86px}.slide:after{inset:10px}
+ .ornament{right:-15%;top:15%;width:55vw;opacity:.4}
+ .grid.three{grid-template-columns:1fr}.grid.two{grid-template-columns:1fr}
+ .card{min-height:auto;padding:20px}.card .num{margin-bottom:10px}
+ .split,.profile-layout{grid-template-columns:1fr;gap:25px}
+ .timeline{grid-template-columns:1fr;gap:22px}
+ .profile-mark{width:112px;height:112px}.profile-mark span{font-size:36px}
+ h1{font-size:clamp(44px,13vw,70px)}
+ h2{font-size:clamp(36px,10vw,52px)}
+ .cover-foot{margin-top:30px}
+}
+@media print{
+ html,body{overflow:visible;height:auto;background:#080c0b}
+ .deck{height:auto}.slide{display:flex!important;position:relative;height:100vh;page-break-after:always;overflow:hidden}
+ .nav,.progress,.hint{display:none}
+}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+  <section class="slide cover active">
+    <div class="ornament"><i class="orbit"></i><i class="orbit two"></i></div>
+    <div class="wordmark"><div class="seal">CP</div><span>Proposta estratégica • 2026</span></div>
+    <h1>Uma presença digital<br><span>à altura da missão.</span></h1>
+    <p class="lead">Estratégia, tecnologia e comunicação para ampliar o alcance da mensagem, aproximar pessoas e fortalecer a experiência da comunidade.</p>
+    <div class="rule"></div>
+    <div class="cover-foot">
+      <div><b>Igreja Casa da Promessa</b><small>Projeto de evolução digital</small></div>
+      <div><b>João Ricardo Nunes Nogueira</b><small>Engenheiro da Computação • Full Stack</small></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">01 / A visão</div>
+    <h2>O digital não substitui o encontro.<br><span class="gold">Ele abre caminhos até ele.</span></h2>
+    <p class="lead">Uma estratégia integrada pode ajudar a igreja a ser encontrada, acolher melhor quem demonstra interesse e dar mais clareza aos processos de comunicação e organização.</p>
+    <div class="grid three" style="margin-top:34px">
+      <article class="card"><div class="num">01</div><div class="label">Alcance</div><h3>Ser encontrado</h3><p>Fazer a mensagem e a programação chegarem a pessoas e famílias da região.</p></article>
+      <article class="card"><div class="num">02</div><div class="label">Relacionamento</div><h3>Aproximar pessoas</h3><p>Facilitar o primeiro contato, a participação em atividades e a comunicação contínua.</p></article>
+      <article class="card"><div class="num">03</div><div class="label">Organização</div><h3>Servir melhor</h3><p>Usar ferramentas digitais para simplificar rotinas e apoiar as equipes.</p></article>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">02 / O ponto de partida</div>
+    <div class="split">
+      <div>
+        <h2>Antes de construir mais, vamos <span class="gold">conectar melhor.</span></h2>
+        <p class="lead">A proposta começa com um diagnóstico do que a igreja já utiliza: site, aplicativo, redes sociais, transmissões, formulários e ferramentas internas.</p>
+        <ul class="list">
+          <li>Mapear canais, acessos, responsáveis e objetivos.</li>
+          <li>Identificar pontos de atrito na experiência digital.</li>
+          <li>Preservar o que funciona e priorizar melhorias úteis.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="quote">“A melhor tecnologia não é a que impressiona. É a que resolve, aproxima e permanece útil.”</div>
+        <p class="small" style="margin:22px 0 0">A confirmação do escopo atual de site e aplicativo será feita na etapa de diagnóstico, junto à equipe responsável.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">03 / Estratégia de alcance</div>
+    <h2>Gestão de tráfego<br><span class="gold">com propósito e mensuração.</span></h2>
+    <p class="lead">Campanhas planejadas para divulgar cultos, eventos, projetos e conteúdos, com segmentação geográfica e acompanhamento de resultados.</p>
+    <div class="grid three" style="margin-top:32px">
+      <article class="card"><div class="label">Meta Ads</div><h3>Instagram & Facebook</h3><p>Campanhas locais, vídeos, divulgação de eventos e conteúdos para públicos relevantes.</p></article>
+      <article class="card"><div class="label">Google</div><h3>Busca e descoberta</h3><p>Presença em pesquisas relevantes, campanhas de pesquisa e páginas de destino claras.</p></article>
+      <article class="card"><div class="label">Otimização</div><h3>Decisão por dados</h3><p>Testes, acompanhamento de custos, análise de contatos e ajustes contínuos.</p></article>
+    </div>
+    <div style="margin-top:24px"><span class="pill">Alcance local</span><span class="pill">Vídeo e conteúdo</span><span class="pill">Eventos</span><span class="pill">Relatórios</span></div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">04 / Ecossistema digital</div>
+    <h2>Uma experiência conectada.<br><span class="gold">Do primeiro clique à participação.</span></h2>
+    <div class="grid two" style="margin-top:25px">
+      <article class="card"><div class="num">A</div><div class="label">Presença web</div><h3>Sites e páginas especiais</h3><p>Páginas de eventos, inscrições, formulários de interesse, integração com WhatsApp, otimização para busca e conteúdo fácil de atualizar.</p></article>
+      <article class="card"><div class="num">B</div><div class="label">Mobilidade</div><h3>Aplicativo e integrações</h3><p>Avaliação da experiência mobile, notificações, agenda, inscrições e integração com ferramentas existentes, conforme viabilidade técnica.</p></article>
+      <article class="card"><div class="num">C</div><div class="label">Operação</div><h3>Sistemas de gestão</h3><p>Organização de contatos, acompanhamento de solicitações, gestão de inscrições e painéis administrativos.</p></article>
+      <article class="card"><div class="num">D</div><div class="label">Eficiência</div><h3>Automação e IA</h3><p>Automatização de tarefas repetitivas, organização de informações e apoio às equipes, com supervisão humana.</p></article>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">05 / Conteúdo e comunicação</div>
+    <div class="split">
+      <div>
+        <h2>Consistência constrói <span class="gold">presença.</span></h2>
+        <p class="lead">Um calendário editorial alinhado à agenda da igreja transforma atividades, mensagens e histórias em comunicação clara e contínua.</p>
+      </div>
+      <div>
+        <ul class="list">
+          <li>Planejamento mensal de publicações e campanhas.</li>
+          <li>Peças digitais para cultos, congressos e projetos.</li>
+          <li>Adaptação de mensagens e trechos de vídeo para formatos sociais.</li>
+          <li>Orientação de linguagem, identidade e chamadas para ação.</li>
+          <li>Indicadores de alcance, interação e tráfego para os canais oficiais.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">06 / Plano de 90 dias</div>
+    <h2>Começar com foco.<br><span class="gold">Evoluir com evidências.</span></h2>
+    <p class="lead">Uma implantação inicial em ciclos, sujeita à validação de prioridades, acessos e disponibilidade das equipes.</p>
+    <div class="timeline">
+      <div class="phase"><div class="when">Dias 01–30</div><h3>Diagnóstico & direção</h3><p>Reunião com responsáveis, auditoria dos canais, mapeamento técnico, definição de públicos, prioridades e indicadores.</p></div>
+      <div class="phase"><div class="when">Dias 31–60</div><h3>Implantação</h3><p>Campanhas-piloto, páginas prioritárias, melhorias rápidas e primeiros fluxos de comunicação e acompanhamento.</p></div>
+      <div class="phase"><div class="when">Dias 61–90</div><h3>Otimização</h3><p>Análise dos dados, ajustes, relatório executivo e plano de evolução para o próximo ciclo.</p></div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">07 / Gestão e confiança</div>
+    <h2>Clareza no processo.<br><span class="gold">Responsabilidade nos dados.</span></h2>
+    <div class="grid three" style="margin-top:30px">
+      <article class="card"><div class="num">01</div><h3>Governança</h3><p>Acessos organizados, responsáveis definidos e ativos digitais sob titularidade da igreja.</p></article>
+      <article class="card"><div class="num">02</div><h3>Privacidade</h3><p>Coleta mínima de dados, consentimento quando aplicável e cuidado especial com informações pessoais.</p></article>
+      <article class="card"><div class="num">03</div><h3>Prestação de contas</h3><p>Relatórios periódicos, metas acordadas e transparência sobre entregas, custos e resultados.</p></article>
+    </div>
+    <p class="small" style="margin-top:24px">A verba de anúncios é paga diretamente às plataformas e não está incluída nos honorários profissionais.</p>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">08 / Quem conduz</div>
+    <h2>Estratégia com visão técnica.<br><span class="gold">Execução com propósito.</span></h2>
+    <div class="profile-layout">
+      <div><div class="profile-mark"><span>JR</span></div><div class="profile-caption">Tecnologia • Desenvolvimento • Inovação</div></div>
+      <div>
+        <div class="eyebrow">João Ricardo Nunes Nogueira</div>
+        <h3 class="serif" style="font-size:28px;font-weight:400;margin:10px 0">Engenheiro da Computação<br>Desenvolvedor Full Stack</h3>
+        <p class="small" style="font-size:14px;max-width:650px">Atuação em desenvolvimento de soluções digitais, aplicações web, integrações, automação de processos e tecnologias de inteligência artificial.</p>
+        <ul class="list">
+          <li>Desenvolvimento de sites, plataformas, APIs e sistemas.</li>
+          <li>Aplicativos, integrações e soluções sob medida.</li>
+          <li>Automação, IA aplicada e otimização de processos.</li>
+          <li>Estratégia digital, presença online e análise de resultados.</li>
+        </ul>
+        <p style="margin-top:24px"><a class="link" href="https://workgit.vercel.app" target="_blank" rel="noopener">Conheça meu portfólio ↗</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <div class="kicker">09 / Modelo de parceria</div>
+    <h2>Um modelo sustentável.<br><span class="gold">Escopo definido, evolução contínua.</span></h2>
+    <div class="grid three" style="margin-top:30px">
+      <article class="card"><div class="label">Recorrente</div><h3>Gestão mensal</h3><p>Planejamento, campanhas, otimizações, acompanhamento e relatórios dentro de um escopo acordado.</p></article>
+      <article class="card"><div class="label">Por projeto</div><h3>Desenvolvimento</h3><p>Sites, páginas, módulos, integrações e automações com orçamento, prazo e critérios de aceite próprios.</p></article>
+      <article class="card"><div class="label">Investimento à parte</div><h3>Verba de mídia</h3><p>Orçamento de anúncios definido e pago pela igreja diretamente às plataformas digitais.</p></article>
+    </div>
+    <div class="rule"></div>
+    <p class="lead" style="font-size:16px">A proposta financeira será apresentada após a reunião de diagnóstico, quando prioridades, volume de trabalho e responsáveis estiverem definidos.</p>
+  </section>
+
+  <section class="slide end">
+    <div class="kicker">Próximo passo</div>
+    <h2>Vamos transformar<br><span class="gold">possibilidades em ação?</span></h2>
+    <p class="lead">Uma reunião de alinhamento é o primeiro passo para conhecer as prioridades da Igreja Casa da Promessa e construir um plano digital viável, mensurável e contínuo.</p>
+    <div class="rule"></div>
+    <h3 style="font-weight:500">João Ricardo Nunes Nogueira</h3>
+    <p class="small">Engenheiro da Computação • Desenvolvedor Full Stack</p>
+    <p><a class="link" href="https://workgit.vercel.app" target="_blank" rel="noopener">workgit.vercel.app ↗</a></p>
+    <p class="small" style="margin-top:35px;letter-spacing:.12em;text-transform:uppercase">Igreja Casa da Promessa • Proposta de evolução digital</p>
+  </section>
+</div>
+
+<div class="hint">Use ← → ou espaço para navegar • F para tela cheia</div>
+<div class="progress" id="progress"></div>
+<nav class="nav">
+  <div class="nav-brand">Casa da Promessa <span style="color:var(--gold)">/</span> Estratégia Digital</div>
+  <div class="controls">
+    <button id="prev" aria-label="Slide anterior">‹</button>
+    <
