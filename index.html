@@ -1,0 +1,1782 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Igreja Casa da Promessa — A Porta do Céu</title>
+<meta name="description" content="Igreja Casa da Promessa — Uma comunidade cristã comprometida com a Palavra de Deus, formando discípulos e transformando vidas através do amor de Cristo.">
+<meta property="og:title" content="Igreja Casa da Promessa — A Porta do Céu">
+<meta property="og:description" content="Uma comunidade cristã comprometida com a Palavra de Deus. Maceió - AL.">
+<meta property="og:image" content="https://www.igrejacasadapromessa.com.br/app-icon.png">
+<link rel="icon" href="https://www.igrejacasadapromessa.com.br/app-icon.png">
+<meta name="theme-color" content="#060812">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://assets.mixkit.co">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://i.ytimg.com">
+<link rel="preconnect" href="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev">
+<link rel="preload" as="image" href="https://www.igrejacasadapromessa.com.br/assets/igreja-logo-transparent-B7mbXCqu.png" fetchpriority="high">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1438232992991-995b7058bbb3?q=80&w=1920&auto=format&fit=crop" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,300;1,400&family=Manrope:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#060812;
+  --bg-2:#0a0e1d;
+  --surface:rgba(255,255,255,.045);
+  --stroke:rgba(255,255,255,.10);
+  --gold:#E8C87A;
+  --gold-2:#F7E7B4;
+  --gold-deep:#B98A2E;
+  --violet:#8B5CF6;
+  --rose:#FF4D6D;
+  --text:#F2EFE9;
+  --muted:#A7A1BC;
+  --radius:20px;
+  --font-display:"Cormorant Garamond",serif;
+  --font-body:"Manrope",sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--font-body);
+  font-size:16.5px;
+  line-height:1.7;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+::selection{background:var(--gold);color:#0a0a0a}
+::-webkit-scrollbar{width:10px}
+::-webkit-scrollbar-track{background:var(--bg-2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--gold-deep),var(--gold));border-radius:8px}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+
+/* ============ TYPO ============ */
+.display{font-family:var(--font-display);font-weight:500;line-height:1.08;letter-spacing:.5px}
+.gold-text{
+  background:linear-gradient(115deg,#B98A2E 0%,#F7E7B4 30%,#E8C87A 50%,#FFF6DC 70%,#D4AF37 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.label{
+  display:inline-flex;align-items:center;gap:14px;
+  font-size:.78rem;font-weight:700;letter-spacing:.35em;text-transform:uppercase;
+  color:var(--gold);
+}
+.label::before,.label::after{content:"";width:44px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.label.solo::after{display:none}
+.section-title{font-size:clamp(2.4rem,5vw,4rem);margin:.6rem 0 1.1rem}
+.section-sub{color:var(--muted);max-width:640px;font-weight:300;font-size:1.05rem}
+.center{text-align:center}
+.center .section-sub{margin-inline:auto}
+.center .label::before{width:60px}
+.center .label::after{width:60px}
+
+/* ============ PRELOADER ============ */
+#preloader{
+  position:fixed;inset:0;z-index:2000;background:var(--bg);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;
+  transition:opacity .8s ease,visibility .8s;
+}
+#preloader.done{opacity:0;visibility:hidden}
+#preloader img{width:74px;animation:pulse 1.6s ease-in-out infinite}
+#preloader .bar{width:180px;height:2px;background:rgba(255,255,255,.1);overflow:hidden;border-radius:2px}
+#preloader .bar i{display:block;height:100%;width:40%;background:linear-gradient(90deg,transparent,var(--gold),transparent);animation:slide 1.1s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.08);opacity:.75}}
+@keyframes slide{0%{transform:translateX(-120%)}100%{transform:translateX(320%)}}
+
+/* ============ HEADER ============ */
+header{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:22px clamp(20px,4vw,56px);
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  transition:background .45s,backdrop-filter .45s,padding .45s,box-shadow .45s;
+}
+header.scrolled{
+  background:rgba(8,10,22,.78);
+  backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+  padding:12px clamp(20px,4vw,56px);
+  box-shadow:0 10px 40px rgba(0,0,0,.45),inset 0 -1px 0 rgba(232,200,122,.25);
+}
+/* header fica acima do menu fullscreen para o botão burger poder fechar */
+header.menu-open{z-index:1200;background:rgba(6,8,18,.94);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.brand img{width:46px;height:46px;object-fit:contain;filter:drop-shadow(0 0 14px rgba(232,200,122,.35));transition:transform .4s}
+.brand:hover img{transform:rotate(-6deg) scale(1.06)}
+.brand .name{display:flex;flex-direction:column;line-height:1.15}
+.brand .name b{font-family:var(--font-display);font-size:1.25rem;font-weight:600;letter-spacing:.04em;white-space:nowrap}
+.brand .name span{font-size:.62rem;letter-spacing:.42em;text-transform:uppercase;color:var(--gold);white-space:nowrap}
+nav.main{display:flex;align-items:center;gap:6px}
+nav.main a{
+  position:relative;padding:10px 14px;font-size:.86rem;font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;color:#D9D4E4;border-radius:10px;transition:color .3s;
+}
+nav.main a::after{
+  content:"";position:absolute;left:14px;right:14px;bottom:4px;height:2px;
+  background:linear-gradient(90deg,var(--gold),var(--gold-2));
+  transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1);border-radius:2px;
+}
+nav.main a:hover,nav.main a.active{color:var(--gold-2)}
+nav.main a:hover::after,nav.main a.active::after{transform:scaleX(1)}
+/* ---- Menu extra (hambúrguer desktop) ---- */
+.nav-more{position:relative}
+.nav-burger{
+  display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;
+  width:42px;height:42px;border-radius:12px;margin-left:4px;
+  background:rgba(255,255,255,.06);border:1px solid var(--stroke);transition:.3s;
+}
+.nav-burger span{display:block;width:18px;height:2px;background:var(--gold-2);border-radius:2px;transition:.3s}
+.nav-burger:hover,.nav-more.open .nav-burger{background:rgba(232,200,122,.16);border-color:rgba(232,200,122,.5)}
+.nav-more.open .nav-burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-more.open .nav-burger span:nth-child(2){opacity:0}
+.nav-more.open .nav-burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.nav-drop{
+  position:absolute;top:calc(100% + 14px);right:0;min-width:250px;z-index:1300;
+  background:rgba(10,13,26,.97);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);
+  border:1px solid rgba(232,200,122,.3);border-radius:18px;padding:14px;
+  box-shadow:0 30px 70px rgba(0,0,0,.6);
+  display:flex;flex-direction:column;gap:2px;
+  max-height:calc(100vh - 120px);overflow-y:auto;overscroll-behavior:contain;
+  opacity:0;visibility:hidden;transform:translateY(-10px);transition:.3s;
+}
+.nav-more.open .nav-drop{opacity:1;visibility:visible;transform:none}
+.nav-drop::before{
+  content:"";position:absolute;top:-1px;left:16px;right:16px;height:2px;border-radius:2px;
+  background:linear-gradient(90deg,var(--gold),var(--rose),var(--violet));
+}
+.nd-title{
+  font-size:.64rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);
+  padding:4px 12px 8px;border-bottom:1px solid var(--stroke);margin-bottom:6px;
+}
+.nav-drop a{
+  padding:10px 12px;border-radius:10px;font-size:.84rem;font-weight:600;letter-spacing:.05em;
+  color:#D9D4E4;transition:.25s;white-space:nowrap;
+}
+.nav-drop a:hover{background:rgba(232,200,122,.12);color:var(--gold-2);transform:translateX(4px)}
+.header-cta{display:flex;align-items:center;gap:12px}
+
+/* ============ BUTTONS ============ */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:15px 30px;border-radius:60px;font-size:.9rem;font-weight:700;
+  letter-spacing:.06em;text-transform:uppercase;transition:transform .3s,box-shadow .3s,background .3s,color .3s;
+  min-height:48px;position:relative;overflow:hidden;white-space:nowrap;
+}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-gold{
+  background:linear-gradient(120deg,#D4AF37,#F7E7B4 45%,#E8C87A 70%,#C9A227);
+  color:#141005;box-shadow:0 12px 34px rgba(212,175,55,.32);
+}
+.btn-gold::before{
+  content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);
+  transform:skewX(-20deg);transition:left .6s;
+}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 18px 44px rgba(212,175,55,.45)}
+.btn-gold:hover::before{left:130%}
+.btn-ghost{
+  border:1px solid rgba(232,200,122,.55);color:var(--gold-2);
+  background:rgba(232,200,122,.06);backdrop-filter:blur(6px);
+}
+.btn-ghost:hover{background:rgba(232,200,122,.16);transform:translateY(-3px);box-shadow:0 14px 34px rgba(232,200,122,.18)}
+.btn-vibrant{
+  background:linear-gradient(120deg,#FF4D6D,#8B5CF6);
+  color:#fff;box-shadow:0 12px 34px rgba(139,92,246,.35);
+}
+.btn-vibrant:hover{transform:translateY(-3px);box-shadow:0 18px 46px rgba(255,77,109,.4)}
+.btn-sm{padding:11px 22px;font-size:.8rem;min-height:44px}
+
+/* ---- Botões de acesso (Líderes / Membro) ---- */
+.btn-lux{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:12px 22px;border-radius:14px;font-size:.78rem;font-weight:800;
+  letter-spacing:.12em;text-transform:uppercase;min-height:46px;
+  position:relative;overflow:hidden;transition:transform .35s,box-shadow .35s,background .35s;white-space:nowrap;
+}
+.btn-lux svg{width:17px;height:17px;flex:none}
+.btn-lux.ghost{
+  border:1px solid rgba(232,200,122,.55);color:var(--gold-2);
+  background:rgba(232,200,122,.07);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+}
+.btn-lux.ghost:hover{background:rgba(232,200,122,.18);transform:translateY(-2px);box-shadow:0 12px 30px rgba(232,200,122,.22)}
+.btn-lux.solid{
+  background:linear-gradient(120deg,#D4AF37,#F7E7B4 45%,#E8C87A 70%,#C9A227);
+  color:#141005;box-shadow:0 12px 30px rgba(212,175,55,.35);
+}
+.btn-lux.solid::before{
+  content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;
+  background:linear-gradient(100deg,transparent,rgba(255,255,255,.6),transparent);
+  transform:skewX(-20deg);transition:left .6s;
+}
+.btn-lux.solid:hover{transform:translateY(-2px);box-shadow:0 18px 40px rgba(212,175,55,.5)}
+.btn-lux.solid:hover::before{left:130%}
+.btn-lux .tag-new{
+  position:absolute;top:-7px;right:-7px;width:16px;height:16px;border-radius:50%;
+  background:var(--rose);border:2px solid var(--bg);
+}
+
+/* ============ MOBILE NAV ============ */
+.burger{
+  display:none;width:48px;height:48px;border-radius:14px;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.06);border:1px solid var(--stroke);z-index:1200;
+}
+.burger span{display:block;width:22px;height:2px;background:var(--gold-2);position:relative;transition:.35s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:22px;height:2px;background:var(--gold-2);transition:.35s}
+.burger span::before{top:-7px}.burger span::after{top:7px}
+.burger.open span{background:transparent}
+.burger.open span::before{top:0;transform:rotate(45deg)}
+.burger.open span::after{top:0;transform:rotate(-45deg)}
+#mobile-menu{
+  position:fixed;inset:0;z-index:1100;background:rgba(6,8,18,.97);
+  backdrop-filter:blur(20px);display:flex;flex-direction:column;align-items:center;gap:6px;
+  opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s;
+  padding:110px 20px 40px;overflow-y:auto;overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+}
+#mobile-menu.open{opacity:1;visibility:visible}
+#mobile-menu .m-main{display:flex;flex-direction:column;align-items:center;gap:2px;flex:none}
+#mobile-menu .m-main a{
+  font-family:var(--font-display);font-size:clamp(1.5rem,5vw,2rem);font-weight:500;padding:8px 30px;
+  color:#EDE9F3;opacity:0;transform:translateY(24px);transition:opacity .5s,transform .5s,color .3s;
+}
+#mobile-menu.open .m-main a{opacity:1;transform:none}
+#mobile-menu .m-main a:hover{color:var(--gold)}
+/* ---- links oficiais do site ---- */
+#mobile-menu .m-official{
+  flex:none;width:100%;max-width:560px;margin-top:26px;padding-top:20px;
+  border-top:1px solid rgba(232,200,122,.25);
+  opacity:0;transform:translateY(24px);transition:opacity .5s .3s,transform .5s .3s;
+}
+#mobile-menu.open .m-official{opacity:1;transform:none}
+#mobile-menu .m-title{
+  display:block;font-family:"Manrope",sans-serif;font-size:.62rem;font-weight:800;
+  letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin:16px 0 8px;text-align:center;
+}
+#mobile-menu .m-title:first-child{margin-top:0}
+#mobile-menu .m-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+#mobile-menu .m-grid a{
+  font-family:"Manrope",sans-serif;font-size:.84rem;font-weight:600;letter-spacing:.03em;
+  padding:9px 15px;border-radius:12px;color:#D9D4E4;background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.09);opacity:0;transform:translateY(14px);
+  transition:opacity .4s,transform .4s,background .25s,color .25s,border-color .25s;
+}
+#mobile-menu.open .m-grid a{opacity:1;transform:none}
+#mobile-menu .m-grid a:hover{background:rgba(232,200,122,.14);color:var(--gold-2);border-color:rgba(232,200,122,.45)}
+#mobile-menu .m-access{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap;justify-content:center;opacity:0;transform:translateY(24px);transition:.5s .45s;flex:none}
+#mobile-menu.open .m-access{opacity:1;transform:none}
+#mobile-menu .m-cta{margin-top:18px;opacity:0;transform:translateY(24px);transition:.5s;flex:none}
+#mobile-menu.open .m-cta{opacity:1;transform:none}
+
+/* ============ HERO ============ */
+.hero{
+  position:relative;min-height:100svh;display:flex;align-items:center;justify-content:center;
+  text-align:center;overflow:hidden;padding:130px 20px 90px;
+}
+.hero-bg{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  background:url("https://images.unsplash.com/photo-1438232992991-995b7058bbb3?q=80&w=1920&auto=format&fit=crop") center/cover no-repeat;
+  animation:kenburns 26s ease-in-out infinite alternate;
+}
+video.hero-bg{animation:none}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.12)}}
+.hero-veil{
+  position:absolute;inset:0;
+  background:
+    linear-gradient(180deg,rgba(6,8,18,.88) 0%,rgba(6,8,18,.55) 40%,rgba(6,8,18,.92) 100%),
+    radial-gradient(ellipse at 50% 120%,rgba(139,92,246,.28),transparent 60%);
+}
+#hero-canvas{position:absolute;inset:0;pointer-events:none}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none}
+.orb.gold{width:420px;height:420px;background:radial-gradient(circle,rgba(232,200,122,.5),transparent 70%);top:-120px;right:-100px;animation:float 9s ease-in-out infinite}
+.orb.violet{width:380px;height:380px;background:radial-gradient(circle,rgba(139,92,246,.5),transparent 70%);bottom:-80px;left:-90px;animation:float 11s ease-in-out infinite reverse}
+.orb.rose{width:260px;height:260px;background:radial-gradient(circle,rgba(255,77,109,.3),transparent 70%);top:40%;left:12%;animation:float 13s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,-40px)}}
+.hero-content{position:relative;z-index:2;max-width:1000px}
+.hero-logo{width:clamp(88px,12vw,130px);margin:0 auto 26px;filter:drop-shadow(0 0 40px rgba(232,200,122,.5));animation:heroIn 1s .1s both}
+.hero h1{font-size:clamp(2.9rem,7.5vw,5.6rem);font-weight:500;letter-spacing:.01em}
+.hero h1 .line{display:block;overflow:hidden}
+.hero h1 .line span{display:block;animation:rise 1.1s cubic-bezier(.2,.7,.2,1) both}
+.hero h1 .line:nth-child(1) span{animation-delay:.25s}
+.hero h1 .line:nth-child(2) span{animation-delay:.4s}
+.hero .tagline{
+  font-family:var(--font-display);font-style:italic;font-weight:300;
+  font-size:clamp(1.3rem,3vw,1.9rem);color:var(--gold-2);margin-top:14px;
+  animation:heroIn 1s .6s both;
+}
+.hero .lead{
+  margin:26px auto 0;max-width:620px;color:#CFC9DC;font-weight:300;font-size:1.06rem;
+  animation:heroIn 1s .75s both;
+}
+.hero-ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:40px;animation:heroIn 1s .9s both}
+@keyframes rise{from{transform:translateY(110%)}to{transform:translateY(0)}}
+@keyframes heroIn{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+
+/* ============ REVEAL ============ */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal[data-delay="1"]{transition-delay:.12s}
+.reveal[data-delay="2"]{transition-delay:.24s}
+.reveal[data-delay="3"]{transition-delay:.36s}
+.reveal[data-delay="4"]{transition-delay:.48s}
+
+/* ============ SECTIONS ============ */
+section{position:relative;padding:clamp(80px,10vw,130px) clamp(20px,5vw,64px)}
+.glow-line{height:1px;background:linear-gradient(90deg,transparent,rgba(232,200,122,.45),transparent)}
+
+/* ---- Sobre ---- */
+#sobre .grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,80px);align-items:center}
+.about-text p{color:var(--muted);margin-bottom:18px;font-weight:300}
+.about-text p strong{color:var(--text);font-weight:600}
+.verse-card{
+  margin-top:30px;padding:26px 30px;border-radius:var(--radius);
+  background:linear-gradient(135deg,rgba(232,200,122,.10),rgba(139,92,246,.10));
+  border:1px solid rgba(232,200,122,.3);position:relative;overflow:hidden;
+}
+.verse-card::before{content:"”";position:absolute;top:-30px;right:14px;font-family:var(--font-display);font-size:8rem;color:rgba(232,200,122,.18)}
+.verse-card p{font-family:var(--font-display);font-style:italic;font-size:1.3rem;color:var(--gold-2);line-height:1.5;position:relative}
+.verse-card span{display:block;margin-top:10px;font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
+.stat{
+  padding:22px 12px;text-align:center;border-radius:16px;
+  background:var(--surface);border:1px solid var(--stroke);transition:border-color .35s,transform .35s;
+}
+.stat:hover{border-color:rgba(232,200,122,.5);transform:translateY(-5px)}
+.stat b{display:block;font-family:var(--font-display);font-size:2.4rem;font-weight:600;line-height:1}
+.stat span{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:8px;display:block}
+.about-visual{position:relative}
+.about-visual .frame{
+  position:absolute;inset:18px -18px -18px 18px;border:1.5px solid rgba(232,200,122,.55);
+  border-radius:var(--radius);pointer-events:none;
+}
+.about-visual .photo{
+  position:relative;border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 40px 90px rgba(0,0,0,.55);
+}
+.about-visual .photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.about-visual:hover .photo img{transform:scale(1.04)}
+.about-visual .badge{
+  position:absolute;left:-22px;bottom:34px;padding:16px 24px;border-radius:16px;
+  background:rgba(8,10,22,.85);backdrop-filter:blur(12px);border:1px solid rgba(232,200,122,.4);
+  box-shadow:0 18px 44px rgba(0,0,0,.5);
+}
+.about-visual .badge b{font-family:var(--font-display);font-size:1.5rem;color:var(--gold-2);display:block;line-height:1.1}
+.about-visual .badge span{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+
+/* ---- Verse marquee ---- */
+.marquee{
+  padding:0;overflow:hidden;border-block:1px solid rgba(232,200,122,.22);
+  background:linear-gradient(90deg,rgba(232,200,122,.05),rgba(139,92,246,.07),rgba(255,77,109,.05));
+}
+.marquee .track{display:flex;gap:60px;width:max-content;padding:22px 0;animation:marquee 38s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.marquee span{font-family:var(--font-display);font-style:italic;font-size:1.35rem;color:rgba(247,231,180,.85);white-space:nowrap;display:flex;align-items:center;gap:60px}
+.marquee span::after{content:"✦";color:var(--gold);font-style:normal;font-size:.9rem}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* ---- Liderança ---- */
+#lideranca{background:linear-gradient(180deg,var(--bg) 0%,#0B0F22 50%,var(--bg) 100%);overflow:hidden}
+#lideranca .wrap{max-width:1180px;margin:0 auto}
+.leader-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,70px);align-items:center;margin-top:54px}
+.leader-photo{position:relative}
+.leader-photo img{border-radius:24px;box-shadow:0 40px 90px rgba(0,0,0,.55);width:100%}
+.leader-photo .halo{
+  position:absolute;inset:-26px;border-radius:32px;z-index:-1;
+  background:conic-gradient(from 210deg,var(--gold),var(--violet),var(--rose),var(--gold));
+  filter:blur(46px);opacity:.4;animation:spin 14s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.leaders{display:flex;flex-direction:column;gap:22px}
+.leader-card{
+  padding:30px 34px;border-radius:var(--radius);background:var(--surface);
+  border:1px solid var(--stroke);backdrop-filter:blur(10px);
+  transition:transform .4s,border-color .4s,box-shadow .4s;position:relative;overflow:hidden;
+}
+.leader-card::after{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--gold),var(--gold-deep));
+}
+.leader-card:hover{transform:translateY(-6px);border-color:rgba(232,200,122,.45);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.leader-card .role{font-size:.7rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.leader-card h3{font-family:var(--font-display);font-size:2rem;font-weight:600;margin:6px 0 10px}
+.leader-card p{color:var(--muted);font-weight:300;font-size:.97rem}
+.leader-card .quote{font-family:var(--font-display);font-style:italic;color:var(--gold-2);margin-top:12px;font-size:1.05rem}
+
+/* ---- Cultos ---- */
+.cultos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:24px;margin-top:56px;max-width:1180px;margin-inline:auto}
+.culto-card{
+  position:relative;border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;
+  border:1px solid var(--stroke);transition:transform .45s,box-shadow .45s,border-color .45s;
+}
+.culto-card:hover{transform:translateY(-10px);border-color:rgba(232,200,122,.55);box-shadow:0 34px 70px rgba(0,0,0,.55)}
+.culto-card .flyer{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;transition:transform .8s;background:#0A0E1D}
+.culto-card:hover .flyer{transform:scale(1.04)}
+.culto-card .accent{position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gold),var(--rose),var(--violet));z-index:2}
+.culto-card .body{position:relative;padding:22px 24px 26px;background:linear-gradient(180deg,#0C1020,#080B16)}
+.culto-card .day{
+  display:inline-block;padding:6px 16px;border-radius:40px;font-size:.7rem;font-weight:800;
+  letter-spacing:.22em;text-transform:uppercase;background:rgba(232,200,122,.15);
+  border:1px solid rgba(232,200,122,.5);color:var(--gold-2);margin-bottom:14px;
+}
+.culto-card h3{font-family:var(--font-display);font-size:1.65rem;font-weight:600;line-height:1.2}
+.culto-card .time{display:flex;align-items:center;gap:9px;margin-top:12px;color:var(--gold);font-weight:600;font-size:.92rem}
+.culto-card .time svg{width:16px;height:16px}
+.cultos-cta{display:flex;justify-content:center;margin-top:48px}
+
+/* ---- Galeria ---- */
+#galeria{background:linear-gradient(180deg,var(--bg),#0A0D1E 55%,var(--bg))}
+.gallery{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:18px;max-width:1180px;margin:54px auto 0;align-items:start;
+}
+.g-item{
+  position:relative;border-radius:18px;overflow:hidden;cursor:pointer;
+  border:1px solid var(--stroke);transition:transform .45s,border-color .45s;
+  aspect-ratio:2/3;
+}
+.g-item.wide{grid-column:1/-1;aspect-ratio:3/2}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s,filter .5s}
+.g-item:hover{transform:translateY(-6px);border-color:rgba(232,200,122,.55)}
+.g-item:hover img{transform:scale(1.09);filter:brightness(.75)}
+.g-item .g-ov{
+  position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,transparent 40%,rgba(6,8,18,.75));
+  opacity:0;transition:opacity .4s;
+}
+.g-item:hover .g-ov{opacity:1}
+.g-item .g-ov span{
+  width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:rgba(232,200,122,.2);border:1.5px solid var(--gold);backdrop-filter:blur(6px);
+}
+.g-item .g-ov svg{width:22px;height:22px;color:var(--gold-2)}
+
+/* ---- Depoimentos (carrossel horizontal) ---- */
+.depo-viewport{
+  max-width:1180px;margin:54px auto 0;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%);
+  mask-image:linear-gradient(90deg,transparent 0,#000 6%,#000 94%,transparent 100%);
+}
+.depo-rail{display:flex;width:max-content;animation:railScroll 55s linear infinite}
+.depo-viewport:hover .depo-rail,.depo-viewport:focus-within .depo-rail{animation-play-state:paused}
+@keyframes railScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.depo{
+  width:340px;flex:none;margin-right:24px;
+  padding:34px 32px;border-radius:var(--radius);background:var(--surface);
+  border:1px solid var(--stroke);position:relative;transition:transform .4s,border-color .4s;
+}
+.depo:hover{transform:translateY(-6px);border-color:rgba(232,200,122,.45)}
+.depo .q{font-family:var(--font-display);font-size:3.4rem;line-height:.6;color:var(--gold);opacity:.85}
+.depo p{font-family:var(--font-display);font-style:italic;font-size:1.22rem;line-height:1.55;color:#E9E4F2;margin:16px 0 20px}
+.depo .stars{color:var(--gold);letter-spacing:3px;font-size:.9rem;margin-bottom:14px}
+.depo .who{display:flex;align-items:center;gap:14px}
+.depo .who .av{
+  width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-display);font-size:1.2rem;font-weight:600;color:#141005;
+  background:linear-gradient(135deg,var(--gold),var(--gold-2));
+}
+.depo .who b{display:block;font-size:.95rem}
+.depo .who span{font-size:.76rem;color:var(--muted);letter-spacing:.06em}
+
+/* ---- Eventos ---- */
+.events-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1180px;margin:54px auto 0}
+.event{
+  border-radius:var(--radius);overflow:hidden;border:1px solid var(--stroke);
+  background:var(--surface);transition:transform .4s,border-color .4s,box-shadow .4s;
+}
+.event:hover{transform:translateY(-8px);border-color:rgba(232,200,122,.5);box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.event img{width:100%;aspect-ratio:2/3;object-fit:cover;height:auto}
+.event .e-body{padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.event .e-body b{font-family:var(--font-display);font-size:1.3rem;font-weight:600}
+.event .e-body span{font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}
+
+/* ---- CTA ---- */
+#participe{padding:0 clamp(20px,5vw,64px)}
+.cta-box{
+  max-width:1180px;margin:0 auto;border-radius:32px;position:relative;overflow:hidden;
+  padding:clamp(56px,8vw,96px) clamp(24px,6vw,80px);text-align:center;
+  background:
+    radial-gradient(ellipse at 15% 20%,rgba(255,77,109,.35),transparent 50%),
+    radial-gradient(ellipse at 85% 80%,rgba(139,92,246,.4),transparent 55%),
+    linear-gradient(135deg,#141033,#0B0E22);
+  border:1px solid rgba(232,200,122,.35);
+}
+.cta-box::before{
+  content:"";position:absolute;inset:0;
+  background:url("https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/galeria/2026/11/86a504f4-c44f-4593-aed3-2a7dfe517001.webp") center/cover;
+  opacity:.14;mix-blend-mode:luminosity;
+}
+.cta-box>*{position:relative}
+.cta-box h2{font-size:clamp(2.2rem,5vw,3.6rem);margin:14px 0 16px}
+.cta-box p{color:#CFC9DC;max-width:560px;margin:0 auto 34px;font-weight:300}
+.cta-actions{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+/* ---- Contato / Footer ---- */
+footer{
+  margin-top:clamp(80px,10vw,130px);background:#04060E;
+  border-top:1px solid rgba(232,200,122,.25);padding:clamp(56px,7vw,84px) clamp(20px,5vw,64px) 30px;
+}
+.f-grid{
+  max-width:1180px;margin:0 auto;display:grid;
+  grid-template-columns:1.4fr 1fr 1.2fr 1fr;gap:clamp(30px,4vw,56px);
+}
+.f-brand img{width:60px;margin-bottom:18px;filter:drop-shadow(0 0 22px rgba(232,200,122,.4))}
+.f-brand h3{font-family:var(--font-display);font-size:1.7rem;font-weight:600}
+.f-brand .tag{font-family:var(--font-display);font-style:italic;color:var(--gold);margin-bottom:14px}
+.f-brand p{color:var(--muted);font-size:.92rem;font-weight:300}
+footer h4{
+  font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);
+  font-weight:800;margin-bottom:20px;
+}
+footer ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+footer ul a{color:var(--muted);font-size:.93rem;transition:color .3s,padding-left .3s;display:inline-flex;align-items:center;gap:9px}
+footer ul a:hover{color:var(--gold-2);padding-left:6px}
+footer ul a svg{width:15px;height:15px;color:var(--gold);flex:none}
+.sociais{display:flex;gap:12px;margin-top:4px}
+.sociais a{
+  width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.05);border:1px solid var(--stroke);transition:.35s;
+}
+.sociais a:hover{background:linear-gradient(135deg,var(--gold),var(--gold-deep));transform:translateY(-4px);border-color:transparent}
+.sociais a:hover svg{color:#141005}
+.sociais svg{width:20px;height:20px;color:var(--gold-2);transition:color .3s}
+.horarios{display:flex;flex-direction:column;gap:9px}
+.horarios div{display:flex;justify-content:space-between;gap:14px;font-size:.9rem;color:var(--muted);border-bottom:1px dashed rgba(255,255,255,.09);padding-bottom:8px}
+.horarios div b{color:var(--gold-2);font-weight:600}
+.f-bottom{
+  max-width:1180px;margin:52px auto 0;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);
+  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  font-size:.8rem;color:#7E7894;
+}
+.f-bottom a{color:var(--gold);transition:color .3s}
+.f-bottom a:hover{color:var(--gold-2)}
+
+/* ---- Explore (cards de seções) ---- */
+#explore{background:linear-gradient(180deg,var(--bg),#0A0E1F 50%,var(--bg))}
+.x-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:20px;max-width:1180px;margin:54px auto 0}
+.x-card{
+  position:relative;display:flex;flex-direction:column;gap:12px;
+  padding:30px 26px 28px;min-height:245px;border-radius:var(--radius);
+  background:var(--surface);border:1px solid var(--stroke);overflow:hidden;
+  transition:transform .4s,border-color .4s,box-shadow .4s,background .4s;
+}
+.x-card::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--rose),var(--violet));opacity:0;transition:.4s}
+.x-card:hover{transform:translateY(-8px);border-color:rgba(232,200,122,.5);background:rgba(232,200,122,.06);box-shadow:0 26px 54px rgba(0,0,0,.45)}
+.x-card:hover::before{opacity:1}
+.x-icon{
+  width:56px;height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;flex:none;
+  background:linear-gradient(135deg,rgba(232,200,122,.22),rgba(139,92,246,.18));
+  border:1px solid rgba(232,200,122,.4);transition:.4s;
+}
+.x-card:hover .x-icon{background:linear-gradient(135deg,var(--gold),var(--gold-deep));transform:rotate(-6deg) scale(1.06)}
+.x-card:hover .x-icon svg{color:#141005}
+.x-icon svg{width:26px;height:26px;color:var(--gold-2);transition:color .4s}
+.x-card h3{font-family:var(--font-display);font-size:1.55rem;font-weight:600;line-height:1.15}
+.x-card p{color:var(--muted);font-size:.9rem;font-weight:300;flex:1}
+.x-go{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:.74rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.x-go svg{width:15px;height:15px;transition:transform .35s}
+.x-card:hover .x-go svg{transform:translateX(6px)}
+.x-unique{
+  grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;gap:34px;
+  padding:clamp(34px,5vw,54px);min-height:0;
+  background:
+    radial-gradient(ellipse at 12% 20%,rgba(255,77,109,.32),transparent 55%),
+    radial-gradient(ellipse at 88% 80%,rgba(139,92,246,.38),transparent 60%),
+    linear-gradient(135deg,#151038,#0B0E22);
+  border:1px solid rgba(232,200,122,.45);
+}
+.x-unique::before{opacity:1}
+.x-unique:hover{transform:translateY(-6px);background:
+  radial-gradient(ellipse at 12% 20%,rgba(255,77,109,.42),transparent 55%),
+  radial-gradient(ellipse at 88% 80%,rgba(139,92,246,.5),transparent 60%),
+  linear-gradient(135deg,#1A1444,#0D1128);box-shadow:0 34px 80px rgba(139,92,246,.28)}
+.xu-content{max-width:640px;display:flex;flex-direction:column;gap:14px;position:relative;z-index:1}
+.xu-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}
+.x-unique h3{font-size:clamp(1.9rem,3.4vw,2.8rem)}
+.x-unique p{color:#CFC9DC;font-size:.98rem;flex:none}
+.xu-icon{
+  width:clamp(92px,12vw,140px);height:clamp(92px,12vw,140px);border-radius:32px;flex:none;
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--gold),var(--gold-2));box-shadow:0 24px 60px rgba(212,175,55,.4);
+  position:relative;z-index:1;transition:transform .45s;
+}
+.x-unique:hover .xu-icon{transform:rotate(-8deg) scale(1.06)}
+.xu-icon svg{width:54%;height:54%;color:#141005}
+
+/* ---- YouTube ---- */
+.yt-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;max-width:1180px;margin:54px auto 0}
+.yt-card{
+  display:flex;flex-direction:column;border-radius:var(--radius);overflow:hidden;
+  background:var(--surface);border:1px solid var(--stroke);
+  transition:transform .4s,border-color .4s,box-shadow .4s;
+}
+.yt-card:hover{transform:translateY(-8px);border-color:rgba(232,200,122,.5);box-shadow:0 28px 60px rgba(0,0,0,.45)}
+.yt-thumb{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#000}
+.yt-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .7s,filter .5s}
+.yt-card:hover .yt-thumb img{transform:scale(1.06);filter:brightness(.72)}
+.yt-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,transparent 45%,rgba(6,8,18,.55))}
+.yt-play span{
+  width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#FF2D2D,#C40000);box-shadow:0 14px 34px rgba(255,45,45,.4);transition:transform .35s;
+}
+.yt-card:hover .yt-play span{transform:scale(1.12)}
+.yt-play svg{width:26px;height:26px;color:#fff;margin-left:3px}
+.yt-body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px}
+.yt-body h3{font-family:var(--font-display);font-size:1.3rem;font-weight:600;line-height:1.3}
+.yt-watch{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.yt-watch svg{width:15px;height:15px;transition:transform .35s}
+.yt-card:hover .yt-watch svg{transform:translateX(6px)}
+.yt-cta{display:flex;justify-content:center;gap:16px;margin-top:46px;flex-wrap:wrap}
+
+/* ---- Instagram ---- */
+.ig-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;max-width:1180px;margin:54px auto 0;align-items:start}
+.ig-cell{
+  position:relative;border-radius:18px;overflow:hidden;border:1px solid var(--stroke);
+  min-height:470px;
+  background:radial-gradient(ellipse at 25% 15%,rgba(255,77,109,.45),transparent 60%),radial-gradient(ellipse at 85% 85%,rgba(139,92,246,.5),transparent 65%),linear-gradient(150deg,#1A1040,#0B0E22);
+  box-shadow:0 20px 50px rgba(0,0,0,.35);transition:transform .4s,border-color .4s;
+}
+.ig-cell:hover{transform:translateY(-6px);border-color:rgba(232,200,122,.5)}
+.ig-fallback{
+  position:absolute;inset:0;z-index:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;
+  padding:32px;text-align:center;
+}
+.ig-fallback svg{width:64px;height:64px;color:#fff;opacity:.9}
+.ig-fallback b{font-family:var(--font-display);font-size:1.5rem;font-weight:600;color:#fff}
+.ig-fallback p{color:#D8D3E6;font-size:.9rem;font-weight:300;max-width:250px}
+.ig-fallback .btn{margin-top:6px}
+.ig-cell .instagram-media{
+  position:relative;z-index:1;margin:0!important;border:0!important;border-radius:0!important;
+  background:transparent!important;max-width:100%!important;
+}
+
+/* ---- Mapa ---- */
+.maps-wrap{display:grid;grid-template-columns:.85fr 1.4fr;gap:26px;max-width:1180px;margin:54px auto 0;align-items:stretch}
+.addr-col{display:flex;flex-direction:column;gap:20px;min-width:0}
+.map-col{display:flex;flex-direction:column;gap:20px;min-width:0}
+.addr-card{min-width:0}
+.addr-card .addr-actions .btn{white-space:normal;text-align:center}
+.map-box{
+  position:relative;border-radius:24px;overflow:hidden;border:1px solid rgba(232,200,122,.4);
+  box-shadow:0 30px 70px rgba(0,0,0,.5);min-height:300px;flex:1;background:#0A0E1D;
+}
+.map-box iframe{width:100%;height:100%;min-height:300px;border:0;display:block}
+.map-tag{
+  position:absolute;left:14px;bottom:14px;padding:8px 16px;border-radius:40px;
+  background:rgba(6,8,18,.85);border:1px solid rgba(232,200,122,.5);backdrop-filter:blur(8px);
+  font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-2);
+  pointer-events:none;
+}
+.addr-card{
+  padding:32px 30px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--stroke);
+  display:flex;flex-direction:column;gap:12px;flex:1;transition:transform .4s,border-color .4s,box-shadow .4s;
+}
+.addr-card:hover{border-color:rgba(232,200,122,.5);transform:translateY(-5px);box-shadow:0 24px 54px rgba(0,0,0,.4)}
+.addr-card h3{font-family:var(--font-display);font-size:1.6rem;font-weight:600}
+.addr-card p{color:var(--muted);font-weight:300;font-size:.97rem;line-height:1.8}
+.addr-card .addr-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:auto;padding-top:10px}
+.addr-badge{
+  display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:40px;width:max-content;
+  background:rgba(139,92,246,.15);border:1px solid rgba(139,92,246,.5);color:#C4B5FD;
+  font-size:.7rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;
+}
+
+/* ---- Floating ---- */
+#to-top{
+  position:fixed;right:26px;bottom:96px;z-index:900;width:50px;height:50px;border-radius:16px;
+  display:flex;align-items:center;justify-content:center;
+  background:rgba(10,12,26,.85);border:1px solid rgba(232,200,122,.5);backdrop-filter:blur(10px);
+  opacity:0;visibility:hidden;transform:translateY(16px);transition:.4s;
+}
+#to-top.show{opacity:1;visibility:visible;transform:none}
+#to-top:hover{background:var(--gold);border-color:var(--gold)}
+#to-top:hover svg{color:#141005}
+#to-top svg{width:20px;height:20px;color:var(--gold)}
+.wpp{
+  position:fixed;right:26px;bottom:26px;z-index:900;overflow:visible;
+  display:flex;align-items:center;gap:12px;padding:14px 22px;border-radius:60px;
+  background:linear-gradient(135deg,#25D366,#128C7E);color:#fff;font-weight:700;font-size:.9rem;
+  box-shadow:0 16px 40px rgba(37,211,102,.4);transition:transform .35s,box-shadow .35s;
+}
+.wpp:hover{transform:translateY(-4px) scale(1.03);box-shadow:0 22px 52px rgba(37,211,102,.55)}
+.wpp svg{width:24px;height:24px}
+.wpp .pulse{position:absolute;inset:0;border-radius:60px;border:2px solid rgba(37,211,102,.7);animation:pulseRing 2s ease-out infinite;pointer-events:none}
+@keyframes pulseRing{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.18);opacity:0}}
+
+/* ---- Lightbox ---- */
+#lightbox{
+  position:fixed;inset:0;z-index:1500;background:rgba(4,5,12,.94);backdrop-filter:blur(10px);
+  display:flex;align-items:center;justify-content:center;padding:30px;
+  opacity:0;visibility:hidden;transition:.4s;cursor:zoom-out;
+}
+#lightbox.open{opacity:1;visibility:visible}
+#lightbox img{max-width:min(1100px,92vw);max-height:86vh;border-radius:18px;border:1px solid rgba(232,200,122,.4);box-shadow:0 40px 100px rgba(0,0,0,.7);transform:scale(.94);transition:transform .4s}
+#lightbox.open img{transform:scale(1)}
+#lightbox .close{position:absolute;top:24px;right:28px;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.08);border:1px solid var(--stroke);display:flex;align-items:center;justify-content:center;font-size:1.4rem;color:#fff;transition:.3s}
+#lightbox .close:hover{background:var(--gold);color:#141005}
+
+/* ---- YouTube modal ---- */
+#yt-modal{
+  position:fixed;inset:0;z-index:1500;background:rgba(4,5,12,.95);backdrop-filter:blur(10px);
+  display:flex;align-items:center;justify-content:center;padding:24px;
+  opacity:0;visibility:hidden;transition:.4s;
+}
+#yt-modal.open{opacity:1;visibility:visible}
+#yt-modal .yt-frame{
+  width:min(960px,94vw);aspect-ratio:16/9;background:#000;border-radius:18px;overflow:hidden;
+  border:1px solid rgba(232,200,122,.4);box-shadow:0 40px 100px rgba(0,0,0,.7);
+  transform:scale(.95);transition:transform .4s;
+}
+#yt-modal.open .yt-frame{transform:scale(1)}
+#yt-modal iframe{width:100%;height:100%;border:0;display:block}
+#yt-modal .close{
+  position:absolute;top:24px;right:28px;width:50px;height:50px;border-radius:50%;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  display:flex;align-items:center;justify-content:center;font-size:1.4rem;color:#fff;transition:.3s;
+}
+#yt-modal .close:hover{background:var(--gold);color:#141005;transform:rotate(90deg)}
+
+/* ============ RESPONSIVE ============ */
+@media(max-width:1440px){
+  .btn-live{display:none}
+}
+@media(max-width:1360px) and (min-width:1151px){
+  /* faixa apertada: nav presente, botões só com ícones */
+  nav.main a{padding:10px 9px;font-size:.78rem;letter-spacing:.04em}
+  .btn-lux{padding:12px 14px;gap:0}
+  .btn-lux .lbl{display:none}
+  .header-cta{gap:9px}
+}
+@media(max-width:1150px){
+  nav.main{display:none}
+  .burger{display:flex}
+  .header-cta{gap:10px}
+}
+@media(max-width:820px){
+  .btn-lux{padding:12px 16px;gap:8px}
+  .btn-lux .lbl{display:inline}
+}
+@media(max-width:700px){
+  .header-cta .btn,.header-cta .btn-lux{display:none}
+  header{padding:16px 18px}
+  header.scrolled{padding:10px 18px}
+  .brand img{width:40px;height:40px}
+}
+@media(max-width:1024px){
+  .maps-wrap{grid-template-columns:1fr}
+  .x-unique{flex-direction:column;text-align:center;align-items:center}
+  .xu-content{align-items:center}
+  .x-unique .xu-cta{justify-content:center}
+}
+@media(max-width:860px){
+  #sobre .grid,.leader-grid{grid-template-columns:1fr}
+  .about-visual{order:-1;max-width:520px;margin-inline:auto}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .gallery{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:560px){
+  .stats{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr}
+  .hero-ctas .btn{width:100%;justify-content:center}
+  .wpp span.txt{display:none}
+  .wpp{padding:16px;border-radius:50%}
+  .brand .name b{font-size:1.05rem}
+  .f-bottom{flex-direction:column;text-align:center}
+  .x-unique{padding:34px 22px}
+  .xu-icon{display:none}
+  .addr-card .addr-actions .btn{width:100%;justify-content:center}
+  .ig-grid,.yt-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+  html{scroll-behavior:auto}
+}
+
+</style>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader" aria-hidden="true">
+  <img width="1600" height="1600" src="https://www.igrejacasadapromessa.com.br/assets/igreja-logo-transparent-B7mbXCqu.png" alt="">
+  <div class="bar"><i></i></div>
+</div>
+
+<!-- HEADER -->
+<header id="header">
+  <a class="brand" href="#inicio">
+    <img width="1600" height="1600" src="https://www.igrejacasadapromessa.com.br/assets/igreja-logo-transparent-B7mbXCqu.png" alt="Logo da Igreja Casa da Promessa">
+    <span class="name"><b>Casa da Promessa</b><span>a porta do céu</span></span>
+  </a>
+  <nav class="main" aria-label="Navegação principal">
+    <a href="#inicio" class="active">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#lideranca">Liderança</a>
+    <a href="#cultos">Cultos</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#contato">Contato</a>
+    <div class="nav-more" id="nav-more">
+      <button class="nav-burger" id="nav-burger" aria-label="Mais seções do site" aria-expanded="false" aria-controls="nav-drop">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-drop" id="nav-drop" role="menu">
+        <span class="nd-title">Navegação</span>
+        <a href="#explore" role="menuitem">Explore a Casa</a>
+        <a href="#youtube" role="menuitem">Vídeos do YouTube</a>
+        <a href="#instagram" role="menuitem">Instagram</a>
+        <a href="#maps" role="menuitem">Como chegar</a>
+        <span class="nd-title">Site oficial</span>
+        <a href="https://www.igrejacasadapromessa.com.br/historia" target="_blank" rel="noopener" role="menuitem">História ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/departamentos" target="_blank" rel="noopener" role="menuitem">Departamentos ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/cadastros" target="_blank" rel="noopener" role="menuitem">Cadastros ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/programacao" target="_blank" rel="noopener" role="menuitem">Programação ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/mensagens" target="_blank" rel="noopener" role="menuitem">Mensagens ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/biblia" target="_blank" rel="noopener" role="menuitem">Bíblia ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/batismo" target="_blank" rel="noopener" role="menuitem">Batismo ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/conexao" target="_blank" rel="noopener" role="menuitem">Conexão ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/casais/inscricao" target="_blank" rel="noopener" role="menuitem">Casais ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/conte-seu-testemunho" target="_blank" rel="noopener" role="menuitem">Testemunhos ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/blog" target="_blank" rel="noopener" role="menuitem">Jornal ICP ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/aplicativo" target="_blank" rel="noopener" role="menuitem">Aplicativo ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/contribua" target="_blank" rel="noopener" role="menuitem">Contribua ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/pedido-oracao" target="_blank" rel="noopener" role="menuitem">Pedidos de oração ↗</a>
+        <a href="https://www.igrejacasadapromessa.com.br/ao-vivo" target="_blank" rel="noopener" role="menuitem">Ao vivo ↗</a>
+      </div>
+    </div>
+  </nav>
+  <div class="header-cta">
+    <a class="btn-lux ghost" href="https://www.igrejacasadapromessa.com.br/sistema/login" target="_blank" rel="noopener" aria-label="Acesso de líderes">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.735H5.81a1 1 0 0 1-.957-.735L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"></path></svg>
+      <span class="lbl">Líderes</span>
+    </a>
+    <a class="btn-lux solid" href="https://www.igrejacasadapromessa.com.br/sistema/login" target="_blank" rel="noopener" aria-label="Área do membro">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      <span class="lbl">Membro</span>
+    </a>
+    <a class="btn btn-ghost btn-sm btn-live" href="https://www.igrejacasadapromessa.com.br/ao-vivo" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+      Assistir ao vivo
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span></span></button>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div id="mobile-menu" role="dialog" aria-modal="true" aria-label="Menu">
+  <nav class="m-main" aria-label="Seções do site">
+    <a href="#inicio">Início</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#lideranca">Liderança</a>
+    <a href="#cultos">Cultos</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#explore">Explore a Casa</a>
+    <a href="#youtube">YouTube</a>
+    <a href="#instagram">Instagram</a>
+    <a href="#maps">Como chegar</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <div class="m-official">
+    <span class="m-title">Site oficial — Sobre nós</span>
+    <div class="m-grid">
+      <a href="https://www.igrejacasadapromessa.com.br/historia" target="_blank" rel="noopener">História ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/departamentos" target="_blank" rel="noopener">Departamentos ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/cadastros" target="_blank" rel="noopener">Cadastros ↗</a>
+    </div>
+    <span class="m-title">Cultos</span>
+    <div class="m-grid">
+      <a href="https://www.igrejacasadapromessa.com.br/programacao" target="_blank" rel="noopener">Programação ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/ao-vivo" target="_blank" rel="noopener">Ao vivo ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/mensagens" target="_blank" rel="noopener">Mensagens ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/biblia" target="_blank" rel="noopener">Bíblia ↗</a>
+    </div>
+    <span class="m-title">Ministérios</span>
+    <div class="m-grid">
+      <a href="https://www.igrejacasadapromessa.com.br/homens" target="_blank" rel="noopener">Homens ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/mulheres" target="_blank" rel="noopener">Mulheres ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/jovens" target="_blank" rel="noopener">Jovens ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/casais" target="_blank" rel="noopener">Casais ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/conexao" target="_blank" rel="noopener">Conexão ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/intercessao" target="_blank" rel="noopener">Intercessão ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/louvor" target="_blank" rel="noopener">Louvor ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/batismo" target="_blank" rel="noopener">Batismo ↗</a>
+    </div>
+    <span class="m-title">Participar</span>
+    <div class="m-grid">
+      <a href="https://www.igrejacasadapromessa.com.br/iniciados-na-fe" target="_blank" rel="noopener">Iniciados na fé ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/blog" target="_blank" rel="noopener">Jornal ICP ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/aplicativo" target="_blank" rel="noopener">Aplicativo ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/contribua" target="_blank" rel="noopener">Contribua ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/conte-seu-testemunho" target="_blank" rel="noopener">Testemunhos ↗</a>
+      <a href="https://www.igrejacasadapromessa.com.br/pedido-oracao" target="_blank" rel="noopener">Pedidos de oração ↗</a>
+    </div>
+  </div>
+
+  <div class="m-access">
+    <a class="btn-lux ghost" href="https://www.igrejacasadapromessa.com.br/sistema/login" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.735H5.81a1 1 0 0 1-.957-.735L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z"></path></svg>
+      Líderes
+    </a>
+    <a class="btn-lux solid" href="https://www.igrejacasadapromessa.com.br/sistema/login" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+      Membro
+    </a>
+  </div>
+  <a class="btn btn-gold m-cta" href="https://www.igrejacasadapromessa.com.br/ao-vivo" target="_blank" rel="noopener">Assistir ao vivo</a>
+</div>
+
+<!-- HERO -->
+<main id="main-content">
+<section class="hero" id="inicio">
+  <video class="hero-bg" autoplay muted loop playsinline preload="none"
+    poster="https://images.unsplash.com/photo-1438232992991-995b7058bbb3?q=80&w=1920&auto=format&fit=crop"
+    aria-hidden="true">
+    <source data-src="https://assets.mixkit.co/videos/5901/5901-720.mp4" type="video/mp4">
+  </video>
+  <div class="hero-veil" aria-hidden="true"></div>
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="orb gold" aria-hidden="true"></div>
+  <div class="orb violet" aria-hidden="true"></div>
+  <div class="orb rose" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <img width="1600" height="1600" class="hero-logo" src="https://www.igrejacasadapromessa.com.br/assets/igreja-logo-transparent-B7mbXCqu.png" alt="">
+    <h1 class="display">
+      <span class="line"><span>Igreja <em class="gold-text" style="font-style:normal">Casa da Promessa</em></span></span>
+    </h1>
+    <p class="tagline">— a porta do céu —</p>
+    <p class="lead">Uma comunidade apaixonada por Jesus, onde a Palavra transforma vidas e o amor de Cristo encontra a sua história.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold" href="#participe">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        Participe conosco
+      </a>
+      <a class="btn btn-ghost" href="https://www.igrejacasadapromessa.com.br/pedido-oracao" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+        Pedidos de oração
+      </a>
+      <a class="btn btn-vibrant" href="https://wa.me/5582991925316?text=Olá!%20Gostaria%20de%20falar%20com%20a%20secretaria%20da%20igreja." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        Fale no WhatsApp
+      </a>
+    </div>
+  </div>
+
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>“Eu sou o caminho, a verdade e a vida” — João 14:6</span>
+    <span>“Porque Deus amou o mundo de tal maneira” — João 3:16</span>
+    <span>“Tudo posso naquele que me fortalece” — Filipenses 4:13</span>
+    <span>“O Senhor é o meu pastor; nada me faltará” — Salmos 23:1</span>
+    <span>“Eu sou o caminho, a verdade e a vida” — João 14:6</span>
+    <span>“Porque Deus amou o mundo de tal maneira” — João 3:16</span>
+    <span>“Tudo posso naquele que me fortalece” — Filipenses 4:13</span>
+    <span>“O Senhor é o meu pastor; nada me faltará” — Salmos 23:1</span>
+  </div>
+</div>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="grid">
+    <div class="about-text reveal">
+      <span class="label">Quem somos</span>
+      <h2 class="display section-title">Uma porta aberta<br><em class="gold-text" style="font-style:normal">para o céu</em></h2>
+      <p>Somos <strong>discípulos de Jesus</strong>, apaixonados pelo reino de Deus. Nossa prioridade é amar as pessoas — nosso chamado é abençoar, alcançar almas e conectar filhos ao Pai, com o propósito de estar sempre perto de cada membro.</p>
+      <p>Acreditamos que <strong>a porta do céu é a mensagem da cruz</strong> — esse é o nosso símbolo. Deus está aqui.</p>
+      <p>A ICP nasceu no coração de Deus aos nossos corações em <strong>10 de novembro de 2019</strong>. Aqui tem avivamento, arrependimento e pessoas comprometidas com o evangelho.</p>
+
+      <div class="verse-card">
+        <p>“E, se alguém ouvir as minhas palavras e não as guardar, eu não o julgarei; pois não vim para julgar o mundo, mas para salvar o mundo.”</p>
+        <span>João 12:47</span>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b class="gold-text" data-count="2019">0</b><span>Fundação</span></div>
+        <div class="stat"><b class="gold-text" data-count="4">0</b><span>Cultos semanais</span></div>
+        <div class="stat"><b class="gold-text" data-count="7" data-suffix="/7">0</b><span>Portas abertas</span></div>
+      </div>
+    </div>
+
+    <div class="about-visual reveal" data-delay="2">
+      <div class="frame" aria-hidden="true"></div>
+      <div class="photo">
+        <img width="4000" height="6000" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/galeria/2026/11/e3a7310f-1a63-457b-b7d5-ab6fc0837f2e.webp" alt="Momento de culto na Igreja Casa da Promessa" loading="lazy">
+      </div>
+      <div class="badge"><b>Desde 2019</b><span>Maceió · Alagoas</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-line" aria-hidden="true"></div>
+
+<!-- LIDERANÇA -->
+<section id="lideranca">
+  <div class="wrap center reveal">
+    <span class="label">Liderança</span>
+    <h2 class="display section-title">Pastores que <em class="gold-text" style="font-style:normal">servem com amor</em></h2>
+    <p class="section-sub">Uma família ungida por Deus, dedicada a pastorear com excelência, intimidade e verdade.</p>
+  </div>
+
+  <div class="leader-grid">
+    <div class="leader-photo reveal">
+      <div class="halo" aria-hidden="true"></div>
+      <img width="1067" height="1178" src="https://www.igrejacasadapromessa.com.br/assets/pastores-D59iVUOt.png" alt="Pastor Gion Lucas e Pastora Stefane Oliveira" loading="lazy">
+    </div>
+
+    <div class="leaders">
+      <article class="leader-card reveal" data-delay="1">
+        <span class="role">Fundador · Pastor</span>
+        <h3>Gion Lucas</h3>
+        <p>Jovem de intimidade com Deus, que faz a obra com muito amor, levando as boas novas da salvação a serviço do reino — e tem sido um diferencial para as nossas vidas.</p>
+        <p class="quote">“A obra é dele, e nós apenas dizemos sim.”</p>
+      </article>
+
+      <article class="leader-card reveal" data-delay="2">
+        <span class="role">Pastora</span>
+        <h3>Stefane Oliveira</h3>
+        <p>Mulher virtuosa e temente a Deus, com o fundamento de que “todas as coisas cooperam para o bem daqueles que amam a Deus”. Espalha o amor de Cristo através da sua vida.</p>
+        <p class="quote">“É um canal de bênçãos, cura e cuidado na vida das pessoas.”</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CULTOS -->
+<section id="cultos">
+  <div class="center reveal">
+    <span class="label">Programação</span>
+    <h2 class="display section-title">Nossos <em class="gold-text" style="font-style:normal">Cultos</em></h2>
+    <p class="section-sub">Participe dos nossos cultos semanais e experimente a presença de Deus.</p>
+  </div>
+
+  <div class="cultos-grid">
+    <article class="culto-card reveal">
+      <img width="1080" height="1350" class="flyer" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/banners/eventos/2026/06/dd8a66fc-e292-4970-a6e5-5ee6727b1c3e.webp" alt="Flyer do Círculo de Oração — terça-feira" loading="lazy">
+      <div class="accent"></div>
+      <div class="body">
+        <span class="day">Terça-feira</span>
+        <h3>Círculo de Oração</h3>
+        <div class="time">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          19h15
+        </div>
+      </div>
+    </article>
+
+    <article class="culto-card reveal" data-delay="1">
+      <img width="1080" height="1350" class="flyer" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/banners/2026/05/c486f3e7-1ae8-4cf7-b2ee-f651f1a8c392.webp" alt="Flyer do Culto da Vitória — quarta-feira" loading="lazy">
+      <div class="accent"></div>
+      <div class="body">
+        <span class="day">Quarta-feira</span>
+        <h3>Culto da Vitória</h3>
+        <div class="time">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          19h15
+        </div>
+      </div>
+    </article>
+
+    <article class="culto-card reveal" data-delay="2">
+      <img width="1080" height="1350" class="flyer" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/banners/eventos/2026/06/b24976e8-9b01-47c2-a800-db052f23845e.webp" alt="Flyer do Culto de Cura e Libertação — sexta-feira" loading="lazy">
+      <div class="accent"></div>
+      <div class="body">
+        <span class="day">Sexta-feira</span>
+        <h3>Culto de Cura e Libertação</h3>
+        <div class="time">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          19h15
+        </div>
+      </div>
+    </article>
+
+    <article class="culto-card reveal" data-delay="3">
+      <img width="1080" height="1350" class="flyer" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/banners/2026/05/647bcdf3-5a9a-413f-b473-01085e4092b2.webp" alt="Flyer do Culto da Família — domingo" loading="lazy">
+      <div class="accent"></div>
+      <div class="body">
+        <span class="day">Domingo</span>
+        <h3>Culto da Família</h3>
+        <div class="time">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+          16h e 19h15
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="cultos-cta reveal">
+    <a class="btn btn-gold" href="https://www.igrejacasadapromessa.com.br/programacao" target="_blank" rel="noopener">Ver programação completa</a>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section id="galeria">
+  <div class="center reveal">
+    <span class="label">Galeria</span>
+    <h2 class="display section-title">Momentos de <em class="gold-text" style="font-style:normal">graça</em></h2>
+    <p class="section-sub">Uma colheita de adoração, comunhão e milagres — clique para ampliar.</p>
+  </div>
+
+  <div class="gallery reveal">
+    <div class="g-item" tabindex="0" role="button" aria-label="Ampliar imagem da galeria">
+      <img width="4000" height="6000" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/galeria/2026/11/86a504f4-c44f-4593-aed3-2a7dfe517001.webp" alt="Culto na Igreja Casa da Promessa" loading="lazy">
+      <div class="g-ov"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span></div>
+    </div>
+    <div class="g-item" tabindex="0" role="button" aria-label="Ampliar imagem da galeria">
+      <img width="4000" height="6000" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/galeria/2026/11/7d106718-4985-459e-8f19-718bdac4e6b4.webp" alt="Comunhão na Igreja Casa da Promessa" loading="lazy">
+      <div class="g-ov"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span></div>
+    </div>
+    <div class="g-item" tabindex="0" role="button" aria-label="Ampliar imagem da galeria">
+      <img width="4000" height="6000" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/galeria/2026/11/a7d4b12e-d11f-42bf-8853-c2ee4cd437c5.webp" alt="Adoração na Igreja Casa da Promessa" loading="lazy">
+      <div class="g-ov"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span></div>
+    </div>
+    <div class="g-item" tabindex="0" role="button" aria-label="Ampliar imagem da galeria">
+      <img width="4000" height="6000" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/galeria/2026/11/1b948c67-4edc-4890-a5bf-6e5a9d0ebdae.webp" alt="Evento na Igreja Casa da Promessa" loading="lazy">
+      <div class="g-ov"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span></div>
+    </div>
+    <div class="g-item" tabindex="0" role="button" aria-label="Ampliar imagem da galeria">
+      <img width="4000" height="6000" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/galeria/2026/11/a179dac5-928f-4ab2-9299-26f1c5870510.webp" alt="Momento especial na Igreja Casa da Promessa" loading="lazy">
+      <div class="g-ov"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span></div>
+    </div>
+    <div class="g-item wide" tabindex="0" role="button" aria-label="Ampliar imagem da galeria">
+      <img width="4000" height="6000" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/galeria/2026/11/e3a7310f-1a63-457b-b7d5-ab6fc0837f2e.webp" alt="Culto da Igreja Casa da Promessa" loading="lazy">
+      <div class="g-ov"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="testemunhos">
+  <div class="center reveal">
+    <span class="label">Testemunhos</span>
+    <h2 class="display section-title">Vidas que foram <em class="gold-text" style="font-style:normal">transformadas</em></h2>
+    <p class="section-sub">“E venceram pelo sangue do Cordeiro e pela palavra do seu testemunho.” — Apocalipse 12:11</p>
+  </div>
+
+  <div class="depo-viewport reveal">
+    <div class="depo-rail" id="depo-rail">
+      <article class="depo">
+        <div class="q">“</div>
+        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p>Entrei na Casa da Promessa buscando respostas e encontrei o amor de Deus de um jeito que nunca tinha vivido. Minha família inteira foi alcançada.</p>
+        <div class="who"><span class="av">M</span><div><b>Mariana S.</b><span>Membro desde 2021</span></div></div>
+      </article>
+
+      <article class="depo">
+        <div class="q">“</div>
+        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p>O culto de cura mudou a minha história. Saí andando, sem dor, e com a certeza de que Jesus ainda faz milagres. Glória a Deus!</p>
+        <div class="who"><span class="av">R</span><div><b>Rafael A.</b><span>Membro desde 2022</span></div></div>
+      </article>
+
+      <article class="depo">
+        <div class="q">“</div>
+        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p>Aqui eu encontrei família. Os pastores pastoreiam de verdade — com presença, oração e cuidado. Recomendo a cada pessoa que conheço.</p>
+        <div class="who"><span class="av">C</span><div><b>Camila R.</b><span>Membro desde 2020</span></div></div>
+      </article>
+
+      <article class="depo">
+        <div class="q">“</div>
+        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p>Estava longa tempo distante da igreja. Voltei e fui recebido de braços abertos. Hoje sirvo no ministério de louvor e minha vida nunca foi tão cheia de propósito.</p>
+        <div class="who"><span class="av">J</span><div><b>João V.</b><span>Membro desde 2023</span></div></div>
+      </article>
+
+      <article class="depo">
+        <div class="q">“</div>
+        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p>O Discipulado transformou o nosso casamento. Aprendemos a orar juntos, perdoar rápido e construir um lar com Deus no centro. Gratidão demais!</p>
+        <div class="who"><span class="av">A</span><div><b>Anderson &amp; Larissa</b><span>Casal desde 2022</span></div></div>
+      </article>
+
+      <article class="depo">
+        <div class="q">“</div>
+        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p>Minha filha começou a amar a casa de Deus antes de mim. Ver ela pedindo para ir ao culto no domingo foi o sinal que eu precisava. Deus escreveu retas.</p>
+        <div class="who"><span class="av">P</span><div><b>Patrícia M.</b><span>Membro desde 2024</span></div></div>
+      </article>
+
+      <article class="depo">
+        <div class="q">“</div>
+        <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+        <p>Perdi o emprego e a igreja foi o apoio que ninguém esperava. Com oração, conselho dos pastores e a comunidade, me reergui. A Casa da Promessa é minha família.</p>
+        <div class="who"><span class="av">D</span><div><b>Diego F.</b><span>Membro desde 2019</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EVENTOS -->
+<section id="eventos">
+  <div class="center reveal">
+    <span class="label">Agenda</span>
+    <h2 class="display section-title">Próximos <em class="gold-text" style="font-style:normal">Eventos</em></h2>
+    <p class="section-sub">Conferências, encontros e celebrações — acompanhe a agenda completa da ICP.</p>
+  </div>
+
+  <div class="events-row">
+    <article class="event reveal">
+      <img width="4000" height="6000" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/galeria/2026/11/a7bae482-85f7-4eca-93fc-79d3b67dd1c7.webp" alt="Foto de um evento na Igreja Casa da Promessa" loading="lazy">
+      <div class="e-body"><b>Eventos em destaque</b><a class="btn btn-ghost btn-sm" href="https://www.igrejacasadapromessa.com.br/eventos" target="_blank" rel="noopener">Ver agenda</a></div>
+    </article>
+    <article class="event reveal" data-delay="1">
+      <img width="4000" height="6000" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/galeria/2026/11/a024545b-33a1-4e71-befa-ed51d8d2624a.webp" alt="Foto de um evento na Igreja Casa da Promessa" loading="lazy">
+      <div class="e-body"><b>Conferência ICP</b><a class="btn btn-ghost btn-sm" href="https://www.igrejacasadapromessa.com.br/eventos" target="_blank" rel="noopener">Inscreva-se</a></div>
+    </article>
+    <article class="event reveal" data-delay="2">
+      <img width="4000" height="6000" src="https://pub-5a215ee310bb4eebab000a65154d7835.r2.dev/galeria/2026/11/de50708d-d12e-4ec5-9d9c-05b86dbbd94f.webp" alt="Foto de um evento na Igreja Casa da Promessa" loading="lazy">
+      <div class="e-body"><b>Conexão &amp; Casais</b><a class="btn btn-ghost btn-sm" href="https://www.igrejacasadapromessa.com.br/eventos" target="_blank" rel="noopener">Saiba mais</a></div>
+    </article>
+  </div>
+</section>
+
+<!-- EXPLORE -->
+<section id="explore">
+  <div class="center reveal">
+    <span class="label">Mais da ICP</span>
+    <h2 class="display section-title">Explore a <em class="gold-text" style="font-style:normal">Casa</em></h2>
+    <p class="section-sub">Batismo, conexão, casais, leitura e aplicativo — tudo o que você precisa em um só lugar.</p>
+  </div>
+
+  <div class="x-grid">
+    <a class="x-card reveal" href="https://www.igrejacasadapromessa.com.br/batismo" target="_blank" rel="noopener">
+      <span class="x-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"></path></svg></span>
+      <h3>Batismo</h3>
+      <p>Celebre sua decisão de seguir Cristo com água e um testemunho que inspira.</p>
+      <span class="x-go">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+    </a>
+
+    <a class="x-card reveal" data-delay="1" href="https://www.igrejacasadapromessa.com.br/conexao" target="_blank" rel="noopener">
+      <span class="x-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg></span>
+      <h3>Conexão</h3>
+      <p>Novo aqui? Faça parte da família e descubra o seu lugar na casa.</p>
+      <span class="x-go">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+    </a>
+
+    <a class="x-card reveal" data-delay="2" href="https://www.igrejacasadapromessa.com.br/casais/inscricao" target="_blank" rel="noopener">
+      <span class="x-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></span>
+      <h3>Casais</h3>
+      <p>Ministério, encontros e inscrições para fortalecer lares e casamentos.</p>
+      <span class="x-go">Inscrever-se <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+    </a>
+
+    <a class="x-card reveal" data-delay="3" href="https://www.igrejacasadapromessa.com.br/blog" target="_blank" rel="noopener">
+      <span class="x-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"></path><path d="M18 14h-8"></path><path d="M15 18h-5"></path><path d="M10 6h8v4h-8V6Z"></path></svg></span>
+      <h3>Jornal ICP</h3>
+      <p>Notícias, devocionais e as histórias que Deus escreve na nossa casa.</p>
+      <span class="x-go">Ler agora <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+    </a>
+
+    <a class="x-card reveal" data-delay="4" href="https://www.igrejacasadapromessa.com.br/aplicativo" target="_blank" rel="noopener">
+      <span class="x-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"></rect><path d="M12 18h.01"></path></svg></span>
+      <h3>Aplicativo</h3>
+      <p>Leve a Palavra e a programação da ICP com você para onde for.</p>
+      <span class="x-go">Baixar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span>
+    </a>
+
+    <a class="x-card x-unique reveal" href="https://www.igrejacasadapromessa.com.br/contribua" target="_blank" rel="noopener">
+      <div class="xu-content">
+        <span class="label solo">Ofertas &amp; Dízimos</span>
+        <h3>Contribua com o <em class="gold-text" style="font-style:normal">Reino</em></h3>
+        <p>Sua oferta espalha o evangelho para além das paredes da nossa casa. Doe com segurança e transparência — Pix, cartão ou transferência, direto do aplicativo do banco.</p>
+        <div class="xu-cta">
+          <span class="btn btn-gold">Quero contribuir
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </span>
+        </div>
+      </div>
+      <span class="xu-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 12 20 22 4 22 4 12"></polyline><rect x="2" y="7" width="20" height="5"></rect><line x1="12" y1="22" x2="12" y2="7"></line><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"></path><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path></svg></span>
+    </a>
+  </div>
+</section>
+
+<!-- YOUTUBE -->
+<section id="youtube">
+  <div class="center reveal">
+    <span class="label">Canal no YouTube</span>
+    <h2 class="display section-title">Últimas <em class="gold-text" style="font-style:normal">ministrações</em></h2>
+    <p class="section-sub">Palestras, pregações e momentos especiais — assista onde e quando quiser.</p>
+  </div>
+
+  <div class="yt-grid">
+    <a class="yt-card reveal" href="https://www.youtube.com/watch?v=iKEA7Ue_XSs" data-video="iKEA7Ue_XSs" target="_blank" rel="noopener">
+      <span class="yt-thumb"><img width="1280" height="720" src="https://i.ytimg.com/vi/iKEA7Ue_XSs/maxresdefault.jpg" alt="Pastor Eduardo Gonçalves — Setembro da Dupla Honra 2026" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/iKEA7Ue_XSs/mqdefault.jpg'"><span class="yt-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></span></span>
+      <span class="yt-body"><h3>Pastor Eduardo Gonçalves | Setembro da Dupla Honra 2026</h3><span class="yt-watch">Assistir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span></span>
+    </a>
+
+    <a class="yt-card reveal" data-delay="1" href="https://www.youtube.com/watch?v=xHvI1-9i1B8" data-video="xHvI1-9i1B8" target="_blank" rel="noopener">
+      <span class="yt-thumb"><img width="1280" height="720" src="https://i.ytimg.com/vi/xHvI1-9i1B8/maxresdefault.jpg" alt="Kellen Byanca — Setembro da Dupla Honra 2026" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/xHvI1-9i1B8/mqdefault.jpg'"><span class="yt-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></span></span>
+      <span class="yt-body"><h3>Kellen Byanca | Setembro da Dupla Honra 2026</h3><span class="yt-watch">Assistir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span></span>
+    </a>
+
+    <a class="yt-card reveal" data-delay="2" href="https://www.youtube.com/watch?v=-dl76ZExx74" data-video="-dl76ZExx74" target="_blank" rel="noopener">
+      <span class="yt-thumb"><img width="1280" height="720" src="https://i.ytimg.com/vi/-dl76ZExx74/maxresdefault.jpg" alt="Pastora Helena Raquel — Setembro da Dupla Honra 2026" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/-dl76ZExx74/mqdefault.jpg'"><span class="yt-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></span></span>
+      <span class="yt-body"><h3>Pastora Helena Raquel | Setembro da Dupla Honra 2026</h3><span class="yt-watch">Assistir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span></span>
+    </a>
+
+    <a class="yt-card reveal" href="https://www.youtube.com/watch?v=G9MyLHdiItY" data-video="G9MyLHdiItY" target="_blank" rel="noopener">
+      <span class="yt-thumb"><img width="1280" height="720" src="https://i.ytimg.com/vi/G9MyLHdiItY/maxresdefault.jpg" alt="Anna Clara Rocha — Setembro da Dupla Honra 2026" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/G9MyLHdiItY/mqdefault.jpg'"><span class="yt-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></span></span>
+      <span class="yt-body"><h3>Anna Clara Rocha | Setembro da Dupla Honra 2026</h3><span class="yt-watch">Assistir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span></span>
+    </a>
+
+    <a class="yt-card reveal" data-delay="1" href="https://www.youtube.com/watch?v=cqwrCYQ7JCk" data-video="cqwrCYQ7JCk" target="_blank" rel="noopener">
+      <span class="yt-thumb"><img width="1280" height="720" src="https://i.ytimg.com/vi/cqwrCYQ7JCk/maxresdefault.jpg" alt="Sarah Farias — Setembro da Dupla Honra 2026" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/cqwrCYQ7JCk/mqdefault.jpg'"><span class="yt-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></span></span>
+      <span class="yt-body"><h3>Sarah Farias | Setembro da Dupla Honra 2026</h3><span class="yt-watch">Assistir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span></span>
+    </a>
+
+    <a class="yt-card reveal" data-delay="2" href="https://www.youtube.com/watch?v=RAizqEegu8M" data-video="RAizqEegu8M" target="_blank" rel="noopener">
+      <span class="yt-thumb"><img width="1280" height="720" src="https://i.ytimg.com/vi/RAizqEegu8M/maxresdefault.jpg" alt="Maria Marçal — Setembro da Dupla Honra 2026" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/RAizqEegu8M/mqdefault.jpg'"><span class="yt-play"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></span></span>
+      <span class="yt-body"><h3>Maria Marçal | Setembro da Dupla Honra 2026</h3><span class="yt-watch">Assistir <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></span></span>
+    </a>
+  </div>
+
+  <div class="yt-cta reveal">
+    <a class="btn btn-gold" href="https://www.youtube.com/@igrejacasadapromessa" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg>
+      Inscreva-se no canal
+    </a>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section id="instagram">
+  <div class="center reveal">
+    <span class="label">@casadapromessa</span>
+    <h2 class="display section-title">Instagram <em class="gold-text" style="font-style:normal">oficial</em></h2>
+    <p class="section-sub">Acompanhe os melhores momentos direto do nosso feed.</p>
+  </div>
+
+  <div class="ig-grid reveal">
+    <div class="ig-cell">
+      <div class="ig-fallback" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg><b>@casadapromessa</b><p>Veja este post direto no nosso Instagram.</p></div>
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DXpqssREc88/" data-instgrm-version="14"></blockquote>
+    </div>
+    <div class="ig-cell">
+      <div class="ig-fallback" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg><b>@casadapromessa</b><p>Veja este post direto no nosso Instagram.</p></div>
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DRwxKlMER7g/" data-instgrm-version="14"></blockquote>
+    </div>
+    <div class="ig-cell">
+      <div class="ig-fallback" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg><b>@casadapromessa</b><p>Veja este post direto no nosso Instagram.</p></div>
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DdEuhY1kRfV/" data-instgrm-version="14"></blockquote>
+    </div>
+    <div class="ig-cell">
+      <div class="ig-fallback" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg><b>@casadapromessa</b><p>Veja este post direto no nosso Instagram.</p></div>
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DLMJiRaNONJ/" data-instgrm-version="14"></blockquote>
+    </div>
+    <div class="ig-cell">
+      <div class="ig-fallback" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg><b>@casadapromessa</b><p>Veja este post direto no nosso Instagram.</p></div>
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DbQpj61RnvC/" data-instgrm-version="14"></blockquote>
+    </div>
+    <div class="ig-cell">
+      <div class="ig-fallback" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg><b>@casadapromessa</b><p>Veja este post direto no nosso Instagram.</p></div>
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DbbWt65xhBf/" data-instgrm-version="14"></blockquote>
+    </div>
+  </div>
+
+  <div class="yt-cta reveal">
+    <a class="btn btn-vibrant" href="https://www.instagram.com/casadapromessa/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+      Seguir no Instagram
+    </a>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="participe">
+  <div class="cta-box reveal">
+    <span class="label solo">Venha fazer parte</span>
+    <h2 class="display">Sua próxima história<br><em class="gold-text" style="font-style:normal">começa aqui</em></h2>
+    <p>Ontem, hoje e sempre — a Casa da Promessa está de portas abertas para você e sua família. Junte-se a nós!</p>
+    <div class="cta-actions">
+      <a class="btn btn-gold" href="https://www.igrejacasadapromessa.com.br/cadastros" target="_blank" rel="noopener">Junte-se a nós</a>
+      <a class="btn btn-ghost" href="https://www.igrejacasadapromessa.com.br/pedido-oracao" target="_blank" rel="noopener">Pedir oração</a>
+      <a class="btn btn-vibrant" href="https://wa.me/5582991925316?text=Olá!%20Gostaria%20de%20falar%20com%20a%20secretaria%20da%20igreja." target="_blank" rel="noopener">WhatsApp da secretaria</a>
+    </div>
+  </div>
+</section>
+
+<!-- MAPA -->
+<section id="maps">
+  <div class="center reveal">
+    <span class="label">Visite a casa</span>
+    <h2 class="display section-title">Onde <em class="gold-text" style="font-style:normal">nós estamos</em></h2>
+    <p class="section-sub">Venha nos visitar — as portas da Casa da Promessa estão sempre abertas.</p>
+  </div>
+
+  <div class="maps-wrap">
+    <div class="addr-col">
+      <div class="addr-card reveal">
+        <span class="x-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+        <h3>Templo — Poço</h3>
+        <p>Rua Pedro Paulino, 152 - Poço<br>Maceió - AL, 57025-340</p>
+        <div class="addr-actions">
+          <a class="btn btn-gold btn-sm" href="https://www.google.com/maps/search/?api=1&query=Rua+Pedro+Paulino,+152+-+Poço,+Maceió+-+AL,+57025-340" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn btn-ghost btn-sm" href="tel:+5582991925316">Ligar agora</a>
+          <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/casadapromessa/" target="_blank" rel="noopener" aria-label="Instagram da Casa da Promessa Maceió">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="addr-card reveal" data-delay="1">
+        <span class="x-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg></span>
+        <h3>Casa da Promessa — Arapiraca</h3>
+        <p>Rua Brasil, 446<br>Arapiraca - AL</p>
+        <div class="addr-actions">
+          <a class="btn btn-gold btn-sm" href="https://www.google.com/maps/search/?api=1&query=Rua+Brasil,+446+-+Brasília,+Arapiraca+-+AL" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/casadapromessa.arapiraca" target="_blank" rel="noopener" aria-label="@casadapromessa.arapiraca — Instagram da Casa da Promessa Arapiraca">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="width:16px;height:16px"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            @casadapromessa.arapiraca
+          </a>
+        </div>
+      </div>
+
+      <div class="addr-card reveal" data-delay="2">
+        <span class="addr-badge">Em breve</span>
+        <h3>Novo templo</h3>
+        <p>Estamos preparando uma nova casa para a família ICP crescer. Fique ligado nas redes sociais para saber quando será a inauguração.</p>
+        <div class="addr-actions">
+          <a class="btn btn-ghost btn-sm" href="https://www.instagram.com/casadapromessa/" target="_blank" rel="noopener">Acompanhar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-col">
+      <div class="map-box reveal">
+        <iframe src="https://www.google.com/maps?q=Rua%20Pedro%20Paulino%2C%20152%20-%20Po%C3%A7o%2C%20Macei%C3%B3%20-%20AL%2C%2057025-340&output=embed" title="Mapa da Igreja Casa da Promessa — Rua Pedro Paulino, 152, Maceió - AL" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <span class="map-tag">Maceió — Poço</span>
+      </div>
+      <div class="map-box reveal" data-delay="1">
+        <iframe src="https://www.google.com/maps?q=Rua%20Brasil%2C%20446%20-%20Bras%C3%ADlia%2C%20Arapiraca%20-%20AL&output=embed" title="Mapa da Casa da Promessa — Rua Brasil, 446, Arapiraca - AL" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        <span class="map-tag">Arapiraca</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer id="contato">
+  <div class="f-grid">
+    <div class="f-brand reveal">
+      <img width="1600" height="1600" src="https://www.igrejacasadapromessa.com.br/assets/igreja-logo-transparent-B7mbXCqu.png" alt="">
+      <h3>Igreja Casa da Promessa</h3>
+      <p class="tag">a porta do céu</p>
+      <p>Uma igreja comprometida com a Palavra de Deus, formando discípulos e transformando vidas através do amor de Cristo.</p>
+      <div class="sociais">
+        <a href="https://www.youtube.com/@igrejacasadapromessa" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        </a>
+        <a href="https://wa.me/5582991925316" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/casadapromessa/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="reveal" data-delay="1">
+      <h4>Links Rápidos</h4>
+      <ul>
+        <li><a href="https://www.igrejacasadapromessa.com.br/historia" target="_blank" rel="noopener">Nossa História</a></li>
+        <li><a href="https://www.igrejacasadapromessa.com.br/departamentos" target="_blank" rel="noopener">Departamentos</a></li>
+        <li><a href="https://www.igrejacasadapromessa.com.br/programacao" target="_blank" rel="noopener">Programação</a></li>
+        <li><a href="https://www.igrejacasadapromessa.com.br/ao-vivo" target="_blank" rel="noopener">Cultos ao Vivo</a></li>
+        <li><a href="https://www.igrejacasadapromessa.com.br/blog" target="_blank" rel="noopener">Jornal ICP</a></li>
+        <li><a href="https://www.igrejacasadapromessa.com.br/conte-seu-testemunho" target="_blank" rel="noopener">Conte seu testemunho</a></li>
+      </ul>
+    </div>
+
+    <div class="reveal" data-delay="2">
+      <h4>Contato</h4>
+      <ul>
+        <li><a href="https://maps.google.com/?q=Rua+Pedro+Paulino,+152+-+Poço,+Maceió+-+AL,+57025-340" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+          Rua Pedro Paulino, 152 - Poço<br>Maceió - AL, 57025-340</a></li>
+        <li><a href="tel:+5582991925316">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+          (82) 99192-5316</a></li>
+        <li><a href="mailto:contatoscasadapromessa@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          contatoscasadapromessa@gmail.com</a></li>
+      </ul>
+    </div>
+
+    <div class="reveal" data-delay="3">
+      <h4>Horários de Culto</h4>
+      <div class="horarios">
+        <div><span>Domingo</span><b>16h e 19h15</b></div>
+        <div><span>Terça</span><b>19h15</b></div>
+        <div><span>Quarta</span><b>19h15</b></div>
+        <div><span>Sexta</span><b>19h15</b></div>
+      </div>
+      <a class="btn btn-gold btn-sm" style="margin-top:20px" href="https://www.igrejacasadapromessa.com.br/programacao" target="_blank" rel="noopener">Ver programação</a>
+    </div>
+  </div>
+
+  <div class="f-bottom">
+    <span>© 2026 Igreja Casa da Promessa. Todos os direitos reservados.</span>
+    <span><a href="https://www.igrejacasadapromessa.com.br/privacidade" target="_blank" rel="noopener">Política de Privacidade</a> · <a href="https://www.igrejacasadapromessa.com.br/sistema/login" target="_blank" rel="noopener">Área Administrativa</a></span>
+  </div>
+</footer>
+
+<!-- FLOATING -->
+<button id="to-top" aria-label="Voltar ao topo">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+</button>
+
+<a class="wpp" href="https://wa.me/5582991925316?text=Olá!%20Gostaria%20de%20falar%20com%20a%20secretaria%20da%20igreja." target="_blank" rel="noopener" aria-label="Fale conosco! pelo WhatsApp">
+  <span class="pulse" aria-hidden="true"></span>
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  <span class="txt">Fale conosco!</span>
+</a>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de imagem">
+  <button class="close" aria-label="Fechar ✕">✕</button>
+  <img src="" alt="Imagem ampliada da galeria">
+</div>
+
+<!-- YOUTUBE MODAL -->
+<div id="yt-modal" role="dialog" aria-modal="true" aria-label="Player do YouTube">
+  <button class="close" aria-label="Fechar ✕">✕</button>
+  <div class="yt-frame"><iframe src="" title="Vídeo do YouTube — Igreja Casa da Promessa" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+</div>
+
+<script>
+/* ============ PRELOADER ============ */
+window.addEventListener("load", () => {
+  setTimeout(() => document.getElementById("preloader").classList.add("done"), 350);
+});
+setTimeout(() => document.getElementById("preloader").classList.add("done"), 2500); // fallback
+
+/* ============ VÍDEO DO HERO (carrega após a pintura inicial) ============ */
+function startHeroVideo() {
+  const v = document.querySelector("video.hero-bg");
+  if (!v || v.dataset.started) return;
+  v.dataset.started = "1";
+  const s = v.querySelector("source[data-src]");
+  if (s) { s.src = s.dataset.src; v.load(); }
+  const p = v.play();
+  if (p && p.catch) p.catch(() => {});
+}
+if ("requestIdleCallback" in window) {
+  window.addEventListener("load", () => requestIdleCallback(startHeroVideo, { timeout: 2500 }));
+} else {
+  window.addEventListener("load", () => setTimeout(startHeroVideo, 1200));
+}
+
+/* ============ HEADER SCROLL ============ */
+const header = document.getElementById("header");
+const toTop = document.getElementById("to-top");
+window.addEventListener("scroll", () => {
+  const y = window.scrollY;
+  header.classList.toggle("scrolled", y > 40);
+  toTop.classList.toggle("show", y > 700);
+}, { passive: true });
+toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+/* ============ MOBILE MENU ============ */
+const burger = document.getElementById("burger");
+const mobileMenu = document.getElementById("mobile-menu");
+const headerEl = document.getElementById("header");
+function toggleMenu(force) {
+  const open = force !== undefined ? force : !mobileMenu.classList.contains("open");
+  mobileMenu.classList.toggle("open", open);
+  burger.classList.toggle("open", open);
+  headerEl.classList.toggle("menu-open", open);
+  burger.setAttribute("aria-expanded", open);
+  burger.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+  document.body.style.overflow = open ? "hidden" : "";
+  if (open) {
+    let i = 0;
+    mobileMenu.querySelectorAll("a").forEach((a) => { a.style.transitionDelay = Math.min(0.04 * i + 0.08, 0.6) + "s"; i++; });
+  } else {
+    mobileMenu.querySelectorAll("a").forEach(a => a.style.transitionDelay = "0s");
+  }
+}
+burger.addEventListener("click", () => toggleMenu());
+mobileMenu.querySelectorAll("a").forEach(a => a.addEventListener("click", () => toggleMenu(false)));
+/* clicar no fundo escuro (fora dos itens) fecha o menu */
+mobileMenu.addEventListener("click", e => { if (e.target === mobileMenu) toggleMenu(false); });
+
+/* ============ MENU EXTRA DO DESKTOP ============ */
+const navMore = document.getElementById("nav-more");
+const navBurger = document.getElementById("nav-burger");
+function closeNavDrop() {
+  navMore.classList.remove("open");
+  navBurger.setAttribute("aria-expanded", "false");
+}
+navBurger.addEventListener("click", e => {
+  e.stopPropagation();
+  const open = !navMore.classList.contains("open");
+  navMore.classList.toggle("open", open);
+  navBurger.setAttribute("aria-expanded", open);
+});
+document.addEventListener("click", e => { if (!navMore.contains(e.target)) closeNavDrop(); });
+navDropLinks = document.querySelectorAll("#nav-drop a");
+navDropLinks.forEach(a => a.addEventListener("click", closeNavDrop));
+
+/* ============ TESTEMUNHOS (loop infinito) ============ */
+(function () {
+  const rail = document.getElementById("depo-rail");
+  if (!rail) return;
+  rail.innerHTML += rail.innerHTML; // duplica para o translateX(-50%) fechar o loop
+})();
+
+/* ============ SCROLL REVEAL ============ */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+}, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+/* ============ COUNTERS ============ */
+const counterIO = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const el = e.target;
+    const end = +el.dataset.count;
+    const suffix = el.dataset.suffix || "";
+    const dur = 1600, t0 = performance.now();
+    function tick(t) {
+      const p = Math.min((t - t0) / dur, 1);
+      const ease = 1 - Math.pow(1 - p, 3);
+      el.textContent = Math.round(end * ease) + (p === 1 ? suffix : "");
+      if (p < 1) requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+    counterIO.unobserve(el);
+  });
+}, { threshold: 0.6 });
+document.querySelectorAll("[data-count]").forEach(el => counterIO.observe(el));
+
+/* ============ ACTIVE NAV ============ */
+const sections = document.querySelectorAll("section[id]");
+const navLinks = document.querySelectorAll("nav.main a");
+const navIO = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      navLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id));
+    }
+  });
+}, { threshold: 0.35 });
+sections.forEach(s => navIO.observe(s));
+
+/* ============ HERO PARTICLES ============ */
+const canvas = document.getElementById("hero-canvas");
+const ctx = canvas.getContext("2d");
+let particles = [];
+function resizeCanvas() {
+  canvas.width = canvas.offsetWidth;
+  canvas.height = canvas.offsetHeight;
+}
+function initParticles() {
+  resizeCanvas();
+  const n = Math.min(70, Math.floor(canvas.width / 22));
+  particles = Array.from({ length: n }, () => ({
+    x: Math.random() * canvas.width,
+    y: Math.random() * canvas.height,
+    r: Math.random() * 2.2 + 0.6,
+    vx: (Math.random() - 0.5) * 0.35,
+    vy: -Math.random() * 0.35 - 0.08,
+    a: Math.random() * 0.55 + 0.15
+  }));
+}
+function drawParticles() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+  particles.forEach(p => {
+    p.x += p.vx; p.y += p.vy;
+    if (p.y < -10) { p.y = canvas.height + 10; p.x = Math.random() * canvas.width; }
+    if (p.x < -10) p.x = canvas.width + 10;
+    if (p.x > canvas.width + 10) p.x = -10;
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(232,200,122,${p.a})`;
+    ctx.fill();
+  });
+  requestAnimationFrame(drawParticles);
+}
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  initParticles();
+  drawParticles();
+  window.addEventListener("resize", initParticles);
+}
+
+/* ============ LIGHTBOX ============ */
+const lightbox = document.getElementById("lightbox");
+const lbImg = lightbox.querySelector("img");
+function openLB(src) { lbImg.src = src; lightbox.classList.add("open"); document.body.style.overflow = "hidden"; }
+function closeLB() { lightbox.classList.remove("open"); document.body.style.overflow = ""; }
+document.querySelectorAll(".g-item").forEach(item => {
+  item.addEventListener("click", () => openLB(item.querySelector("img").src));
+  item.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLB(item.querySelector("img").src); } });
+});
+lightbox.addEventListener("click", closeLB);
+
+/* ============ YOUTUBE MODAL ============ */
+const ytModal = document.getElementById("yt-modal");
+const ytFrame = ytModal.querySelector("iframe");
+function closeYt() {
+  ytModal.classList.remove("open");
+  ytFrame.src = "";
+  document.body.style.overflow = "";
+}
+document.querySelectorAll(".yt-card").forEach(card => {
+  card.addEventListener("click", e => {
+    e.preventDefault();
+    ytFrame.src = "https://www.youtube-nocookie.com/embed/" + card.dataset.video + "?autoplay=1";
+    ytModal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  });
+});
+ytModal.addEventListener("click", e => {
+  if (e.target === ytModal || e.target.classList.contains("close")) closeYt();
+});
+
+document.addEventListener("keydown", e => { if (e.key === "Escape") { closeLB(); closeYt(); toggleMenu(false); closeNavDrop(); } });
+</script>
+<script>
+/* Título acessível nos iframes criados dinamicamente pelo embed do Instagram */
+(function () {
+  const label = "Publicação do Instagram — Igreja Casa da Promessa";
+  const tag = el => { if (el.tagName === "IFRAME" && !el.title) el.title = label; };
+  document.querySelectorAll("iframe").forEach(tag);
+  new MutationObserver(muts => {
+    muts.forEach(m => m.addedNodes.forEach(n => {
+      if (n.nodeType !== 1) return;
+      tag(n);
+      n.querySelectorAll && n.querySelectorAll("iframe").forEach(tag);
+    }));
+  }).observe(document.body, { childList: true, subtree: true });
+
+  /* Carrega o embed.js do Instagram só quando a seção chega perto da tela */
+  const ig = document.getElementById("instagram");
+  if (!ig) return;
+  const loadIg = () => {
+    const s = document.createElement("script");
+    s.src = "https://www.instagram.com/embed.js";
+    s.async = true;
+    document.body.appendChild(s);
+  };
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(entries => {
+      if (entries.some(e => e.isIntersecting)) { io.disconnect(); loadIg(); }
+    }, { rootMargin: "600px 0px" });
+    io.observe(ig);
+  } else {
+    window.addEventListener("load", loadIg);
+  }
+})();
+</script>
+</body>
+</html>
